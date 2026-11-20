@@ -1,1888 +1,1271 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9CZ8P27RE6"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swarayee Comps & Infotech (OPC) Pvt. Ltd. | Education, Banking, Rubber Stamps & Pallets</title>
+  <meta name="description" content="Swarayee Comps & Infotech (OPC) Pvt. Ltd. — MKCL Authorized Computer Education, Digital & Banking Support, Custom Rubber Stamp Making, and Industrial Wooden Pallets Supplier in Satara & Ratnagiri." />
 
-  gtag('config', 'G-9CZ8P27RE6');
-</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Swarayee Comps & Infotech offers MS-CIT, KLiC, Tally, Typing, DTP, AutoCAD, Digital Services and Business Support in Undale, Ghogaon and Dabhole Bk., Maharashtra.">
-<meta name="keywords" content="Swarayee Infotech, Swarayee Comps, MS-CIT, KLiC, computer courses, Tally, Typing, DTP, AutoCAD, computer classes, Undale, Ghogaon, Dabhole, Sangameshwar, Karad, Ratnagiri">
-<meta name="author" content="Swarayee Comps & Infotech">
-<meta name="google-site-verification" content="-FtAtKYoozcTMvW_Nlxu1TUNVz1s18THOmMA4EEZCYM" />
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0b5cab">
-<!-- Open Graph -->
-<meta property="og:title" content="Swarayee Comps & Infotech">
-<meta property="og:description" content="Computer Courses, Digital Services, Banking Support and Business Services by Swarayee Comps & Infotech.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://swarayeeinfotech.com/">
-<meta property="og:site_name" content="Swarayee Comps & Infotech">
-<link rel="canonical" href="https://swarayeeinfotech.com/">
-<title>Swarayee Comps & Infotech</title>
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
-}
+  <!-- Circular Logo Favicon -->
+  <link rel="icon" type="image/png" href="swarayee-logo.png" />
 
-body{
-    font-family:Arial,Helvetica,sans-serif;
-    color:#172033;
-    background:#f7f9fc;
-    line-height:1.6;
-}
+  <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-a{
-    text-decoration:none;
-    color:inherit;
-}
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
 
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
-}
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
-/* HEADER */
-header{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    background:#ffffff;
-    box-shadow:0 2px 15px rgba(0,0,0,.08);
-}
-
-.navbar{
-    min-height:78px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:20px;
-}
-
-    .brand{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
-
-.brand img{
-    width:150px;
-    height:115px;
-    object-fit:contain;
-    border-radius:10px;
-}
-
-.brand-text h1{
-    font-size:20px;
-    letter-spacing:1.5px;
-    color:#123b70;
-}
-
-.brand-text p{
-    font-size:12px;
-    color:#68758a;
-}
-
-nav{
-    display:flex;
-    gap:22px;
-    align-items:center;
-}
-
-nav a{
-    font-size:14px;
-    font-weight:600;
-    color:#26364d;
-    transition:.3s;
-}
-
-nav a:hover{
-    color:#087f9c;
-}
-
-/* HERO */
-.hero{
-    min-height:650px;
-    display:flex;
-    align-items:center;
-    background:
-linear-gradient(90deg,rgba(4,24,55,.92),rgba(4,24,55,.62),rgba(4,24,55,.35)),
-url("logo-professional-panel.jpg") center/300px auto no-repeat;
-}
-
-.hero-content{
-    color:white;
-    max-width:800px;
-    padding:95px 0;
-}
-
-.tagline{
-    font-size:18px;
-    letter-spacing:4px;
-    color:#72d6e8;
-    font-weight:700;
-    margin-bottom:22px;
-    text-transform:none;
-}
-.hero h2{
-    font-size:clamp(48px,6vw,78px);
-    line-height:1.02;
-    font-weight:800;
-    letter-spacing:-1.5px;
-    color:#ffffff;
-    max-width:780px;
-    margin-bottom:28px;
-    text-shadow:0 4px 18px rgba(0,0,0,.28);
-}
-
-.hero p{
-    font-size:18px;
-    line-height:1.85;
-    font-weight:400;
-    letter-spacing:.15px;
-    color:#eef6ff;
-    max-width:700px;
-    margin-bottom:34px;
-    text-align:left;
-    text-shadow:0 2px 8px rgba(0,0,0,.18);
-}
-
-.btn{
-    display:inline-block;
-    padding:13px 25px;
-    border-radius:30px;
-    margin-right:10px;
-    margin-bottom:10px;
-    font-weight:700;
-    transition:.3s;
-}
-
-.btn-primary{
-    background:#10a4bd;
-    color:white;
-}
-
-.btn-primary:hover{
-    background:#087f9c;
-    transform:translateY(-2px);
-}
-
-.btn-light{
-    background:white;
-    color:#123b70;
-}
-
-.btn-light:hover{
-    transform:translateY(-2px);
-}
-
-.btn-whatsapp{
-    background:#20b968;
-    color:white;
-}
-
-.btn-whatsapp:hover{
-    background:#159653;
-}
-
-/* SECTIONS */
-section{
-    padding:80px 0;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:45px;
-}
-
-.section-title h2{
-    font-size:38px;
-    color:#123b70;
-    margin-bottom:10px;
-}
-
-.section-title p{
-    color:#6d7889;
-}
-
-/* ABOUT */
-.about-grid{
-    display:grid;
-    grid-template-columns:1.2fr 1fr;
-    gap:40px;
-    align-items:center;
-}
-
-.about-text h3{
-    font-size:30px;
-    color:#123b70;
-    margin-bottom:18px;
-}
-
-.about-text p{
-    color:#5c6879;
-    margin-bottom:15px;
-}
-
-.about-boxes{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:18px;
-}
-
-.info-box{
-    background:white;
-    padding:25px;
-    border-radius:15px;
-    box-shadow:0 8px 25px rgba(16,45,80,.08);
-    border-top:4px solid #10a4bd;
-}
-
-.info-box h4{
-    color:#123b70;
-    margin-bottom:8px;
-}
-
-.info-box p{
-    color:#697587;
-    font-size:14px;
-}
-
-/* CARDS */
-.cards{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:24px;
-}
-
-.card{
-    background:white;
-    padding:30px 25px;
-    border-radius:16px;
-    box-shadow:0 8px 25px rgba(16,45,80,.08);
-    transition:.3s;
-    border:1px solid #e9eef5;
-}
-
-.card:hover{
-    transform:translateY(-7px);
-    box-shadow:0 15px 35px rgba(16,45,80,.14);
-}
-
-.card-icon{
-    width:52px;
-    height:52px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    border-radius:12px;
-    background:#e9f8fb;
-    font-size:25px;
-    margin-bottom:18px;
-}
-
-.card h3{
-    color:#123b70;
-    margin-bottom:10px;
-}
-
-.card p{
-    color:#687587;
-    font-size:14px;
-}
-
-/* WHY */
-.why{
-    background:#eef6fb;
-}
-
-.why-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:22px;
-}
-
-.why-card{
-    text-align:center;
-    background:white;
-    padding:28px 18px;
-    border-radius:15px;
-}
-
-.why-card strong{
-    display:block;
-    color:#123b70;
-    font-size:18px;
-    margin-bottom:8px;
-}
-
-.why-card span{
-    color:#6b7788;
-    font-size:14px;
-}
-
-/* CENTERS */
-.centers{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:24px;
-}
-
-.center-card{
-    background:white;
-    padding:28px;
-    border-radius:16px;
-    box-shadow:0 8px 25px rgba(16,45,80,.08);
-    border-left:5px solid #10a4bd;
-}
-
-.center-card h3{
-    color:#123b70;
-    margin-bottom:15px;
-}
-
-.center-card p{
-    color:#667386;
-    margin-bottom:6px;
-    font-size:14px;
-}
-
-.map-btn{
-    display:inline-block;
-    margin-top:18px;
-    padding:10px 18px;
-    background:#123b70;
-    color:white;
-    border-radius:25px;
-    font-size:13px;
-    font-weight:700;
-}
-
-/* CONTACT */
-.contact{
-    background:#071b35;
-    color:white;
-}
-
-.contact .section-title h2{
-    color:white;
-}
-
-.contact .section-title p{
-    color:#c8d4e4;
-}
-
-.contact-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:18px;
-}
-
-.contact-card{
-    padding:25px;
-    background:rgba(255,255,255,.08);
-    border:1px solid rgba(255,255,255,.12);
-    border-radius:15px;
-}
-
-.contact-card h4{
-    color:#72d6e8;
-    margin-bottom:8px;
-}
-
-.contact-card p{
-    color:#e2eaf4;
-    font-size:14px;
-}
-
-.contact-card a{
-    color:white;
-}
-
-/* FOOTER */
-footer{
-    background:
-        linear-gradient(rgba(3,29,56,.72),rgba(3,29,56,.82)),
-url("images/swarayee-footer-clean-monochrome-vector.svg") center/cover no-repeat;
-    color:#fff;
-    padding:45px 0;
-    text-align:center;
-    font-size:13px;
-}
-/* FLOATING WHATSAPP */
-.whatsapp{
-    position:fixed;
-    right:22px;
-    bottom:22px;
-    width:58px;
-    height:58px;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:#20b968;
-    color:white;
-    font-size:27px;
-    box-shadow:0 8px 25px rgba(0,0,0,.25);
-    z-index:999;
-}
-
-/* MOBILE */
-@media(max-width:900px){
-
-    nav{
-        display:none;
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff5ff',
+              100: '#dbe8fe',
+              500: '#164ea8',
+              600: '#0d3b86',
+              700: '#092c69',
+              800: '#072252',
+              900: '#051738',
+            },
+            saffron: {
+              50: '#fff7ed',
+              100: '#ffedd5',
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          }
+        }
+      }
     }
+  </script>
 
-    .about-grid{
-        grid-template-columns:1fr;
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
     }
-
-    .cards{
-        grid-template-columns:repeat(2,1fr);
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
     }
-
-    .why-grid{
-        grid-template-columns:repeat(2,1fr);
+    .hero-gradient {
+      background: radial-gradient(circle at top right, rgba(13, 59, 134, 0.11), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(249, 115, 22, 0.10), transparent 45%),
+                  linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
     }
-
-    .centers{
-        grid-template-columns:1fr;
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
-
-    .contact-grid{
-        grid-template-columns:repeat(2,1fr);
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 35px -10px rgba(9, 44, 105, 0.10);
+      border-color: #fdba74;
     }
-}
-
-@media(max-width:600px){
-
-    .navbar{
-        min-height:115px;
-    }
-
-    .brand img{
-        width:110px;
-        height:90px;
-    }
-
-    .brand-text h1{
-        font-size:15px;
-    }
-
-    .brand-text p{
-        font-size:10px;
-    }
-
-    .hero{
-        min-height:600px;
-    }
-
-    .hero h2{
-        font-size:42px;
-    }
-
-    .hero p{
-        font-size:15px;
-    }
-}
- 
-#centers{
-    scroll-margin-top:90px;
-    margin-bottom:0 !important;
-    padding-bottom:25px !important;
-}
-
-.contact{
-    margin-top:0 !important;
-    padding-top:65px !important;
-}
-}
-
-/* ABOUT TEXT */
-.about-text p{
-    color:#5c6879;
-    margin-bottom:24px;
-    line-height:1.9;
-    text-align:justify;
-}
-
-/* JOURNEY */
-.about-journey{
-    margin-top:20px;
-    margin-bottom:35px;
-}
-
-.about-journey h3{
-    color:#123b70;
-    font-size:28px;
-    line-height:1.4;
-    margin-top:0;
-    margin-bottom:28px;
-}
-
-.journey-item{
-    margin-bottom:32px;
-}
-
-.journey-item strong{
-    display:block;
-    color:#123b70;
-    font-size:17px;
-    margin-bottom:10px;
-}
-
-.journey-item span{
-    display:block;
-    color:#5c6879;
-    line-height:1.9;
-    text-align:justify;
-}
-
-/* MISSION / VISION / VALUES / MESSAGE */
-.about-mission{
-    margin-top:30px;
-}
-
-.about-mission h3{
-    color:#123b70;
-    font-size:25px;
-    line-height:1.4;
-    margin-top:42px;
-    margin-bottom:16px;
-}
-
-.about-mission h3:first-child{
-    margin-top:0;
-}
-
-.about-mission p{
-    color:#5c6879;
-    margin-bottom:30px;
-    line-height:1.9;
-    text-align:justify;
-}
-
-.about-mission p strong{
-    color:#123b70;
-}
-
-/* =========================================
-   PREMIUM HERO UPGRADE
-   ========================================= */
-
-.hero{
-    position:relative;
-    min-height:680px;
-    display:flex;
-    align-items:center;
-    overflow:hidden;
-
-    background:
-        linear-gradient(
-            90deg,
-            rgba(5,24,55,.96) 0%,
-            rgba(5,24,55,.82) 42%,
-            rgba(5,24,55,.45) 72%,
-            rgba(5,24,55,.22) 100%
-        ),
-        url("logo-professional-panel.jpg") center/cover no-repeat;
-}
-
-/* subtle premium light effect */
-.hero::before{
-    content:"";
-    position:absolute;
-    width:520px;
-    height:520px;
-    right:-160px;
-    top:50%;
-    transform:translateY(-50%);
-    background:rgba(43,203,226,.12);
-    border-radius:50%;
-    filter:blur(10px);
-    pointer-events:none;
-}
-
-/* hero content */
-.hero-content{
-    position:relative;
-    z-index:2;
-    color:white;
-    max-width:820px;
-    padding:105px 0;
-}
-
-/* Sanskrit tagline */
-.tagline{
-    display:inline-block;
-    font-size:17px;
-    letter-spacing:3px;
-    color:#8de9f5;
-    font-weight:700;
-    margin-bottom:24px;
-    padding:8px 15px;
-    border-left:3px solid #19b8d2;
-    background:rgba(255,255,255,.06);
-    backdrop-filter:blur(6px);
-    border-radius:0 8px 8px 0;
-}
-
-/* Main heading */
-.hero h2{
-    font-size:clamp(48px,6vw,78px);
-    line-height:1.02;
-    font-weight:800;
-    letter-spacing:-1.8px;
-    color:#ffffff;
-    max-width:800px;
-    margin-bottom:30px;
-
-    text-shadow:
-        0 5px 20px rgba(0,0,0,.38);
-}
-
-/* Description */
-.hero p{
-    font-size:18px;
-    line-height:1.8;
-    font-weight:400;
-    letter-spacing:.1px;
-    color:#f2f8ff;
-    max-width:700px;
-    margin-bottom:38px;
-    text-align:left;
-
-    text-shadow:0 2px 8px rgba(0,0,0,.25);
-}
-
-/* All buttons */
-.hero .btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    min-height:50px;
-    padding:14px 27px;
-    border-radius:30px;
-    margin-right:10px;
-    margin-bottom:10px;
-    font-weight:700;
-    letter-spacing:.2px;
-    transition:all .3s ease;
-    box-shadow:0 8px 22px rgba(0,0,0,.18);
-}
-
-/* Primary */
-.hero .btn-primary{
-    background:linear-gradient(135deg,#13b7d0,#087f9c);
-    color:#ffffff;
-    border:1px solid rgba(255,255,255,.15);
-}
-
-.hero .btn-primary:hover{
-    transform:translateY(-4px);
-    box-shadow:0 12px 28px rgba(8,127,156,.38);
-}
-
-/* Contact */
-.hero .btn-light{
-    background:rgba(255,255,255,.96);
-    color:#123b70;
-    border:1px solid rgba(255,255,255,.7);
-}
-
-.hero .btn-light:hover{
-    transform:translateY(-4px);
-    background:#ffffff;
-    box-shadow:0 12px 28px rgba(255,255,255,.22);
-}
-
-/* WhatsApp */
-.hero .btn-whatsapp{
-    background:linear-gradient(135deg,#22c55e,#16a34a);
-    color:#ffffff;
-    border:1px solid rgba(255,255,255,.15);
-}
-
-.hero .btn-whatsapp:hover{
-    transform:translateY(-4px);
-    box-shadow:0 12px 28px rgba(22,163,74,.35);
-}
-
-/* Mobile */
-@media(max-width:600px){
-
-    .hero{
-        min-height:650px;
-    }
-
-    .hero-content{
-        padding:85px 0;
-    }
-
-    .tagline{
-        font-size:14px;
-        letter-spacing:2px;
-    }
-
-    .hero h2{
-        font-size:42px;
-        line-height:1.06;
-        letter-spacing:-1px;
-    }
-
-    .hero p{
-        font-size:15px;
-        line-height:1.7;
-    }
-
-    .hero .btn{
-        width:100%;
-        margin-right:0;
-    }
-}
-/* DIGITAL PROFILES */
-.digital-profiles{
-    padding:60px 20px;
-    background:#f8fbff;
-}
-
-.digital-profiles .section-title{
-    text-align:center;
-    margin-bottom:30px;
-}
-
-.digital-profiles .section-title h2{
-    margin-bottom:8px;
-}
-
-.digital-profiles .section-title p{
-    color:#666;
-}
-
-.social-grid{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:18px;
-}
-
-.social-card{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    width:320px;
-    padding:18px 20px;
-    background:#ffffff;
-    border-radius:14px;
-    text-decoration:none;
-    color:#222;
-    box-shadow:0 5px 18px rgba(0,0,0,0.08);
-    border:1px solid #e5edf5;
-    transition:all 0.25s ease;
-}
-
-.social-card:hover{
-    transform:translateY(-4px);
-    box-shadow:0 9px 25px rgba(0,0,0,0.12);
-}
-
-.social-icon{
-    font-size:30px;
-    width:48px;
-    height:48px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    border-radius:12px;
-    background:#f2e9ff;
-}
-
-.social-info{
-    display:flex;
-    flex-direction:column;
-}
-
-.social-info strong{
-    font-size:17px;
-}
-
-.social-info small{
-    margin-top:3px;
-    color:#666;
-    font-size:13px;
-}  
-/* Header: logo aligned to the left */
-header .container.navbar {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 10px 28px;
-  box-sizing: border-box;
-}
-
-header .brand {
-  margin-right: auto;
-  display: flex;
-  align-items: center;
-}
-
-header .brand img {
-  display: block;
-  width: auto;
-  height: 72px;
-  max-width: 180px;
-  object-fit: contain;
-}
-
-header .container.navbar nav {
-  margin-left: auto;
-}
-
-/* Reduce the large hero section */
-#home.hero,
-section#home,
-.hero-section,
-.hero {
-  height: auto !important;
-  min-height: 420px !important;
-  padding-top: 40px !important;
-  padding-bottom: 40px !important;
-  background-position: center !important;
-  background-size: cover !important;
-}
-
-/* Make the hero headline smaller */
-#home h1,
-.hero h1,
-.hero-section h1 {
-  font-size: clamp(30px, 3.5vw, 42px) !important;
-  line-height: 1.15 !important;
-  max-width: 18ch;
-}
-
-/* Mobile adjustments */
-@media (max-width: 767px) {
-  header .container.navbar {
-    padding: 10px 16px;
-  }
-
-  header .brand img {
-    height: 58px;
-    max-width: 145px;
-  }
-
-  #home.hero,
-  section#home,
-  .hero-section,
-  .hero {
-    min-height: 360px !important;
-    padding-top: 30px !important;
-    padding-bottom: 30px !important;
-  }
-
-  #home h1,
-  .hero h1,
-  .hero-section h1 {
-    font-size: clamp(27px, 7vw, 34px) !important;
-  }
-  /* Swarayee Hero Section — compact layout */
-#home.hero {
-  min-height: 370px !important;
-  height: auto !important;
-  padding: 32px 0 !important;
-  background-color: #102444 !important;
-
-  /* Keep the overlay and reduce the background image size */
-  background-size: cover, 58% auto !important;
-  background-position: center, right center !important;
-  background-repeat: no-repeat, no-repeat !important;
-}
-
-#home.hero .hero-content {
-  max-width: 720px;
-}
-
-#home.hero h2 {
-  font-size: clamp(30px, 3.5vw, 44px) !important;
-  line-height: 1.12 !important;
-  max-width: 680px;
-  margin-bottom: 18px !important;
-}
-
-#home.hero p {
-  font-size: 16px !important;
-  line-height: 1.6 !important;
-  max-width: 650px;
-  margin-bottom: 20px !important;
-}
-
-/* Mobile display */
-@media (max-width: 767px) {
-  #home.hero {
-    min-height: 320px !important;
-    padding: 26px 0 !important;
-    background-size: cover, 90% auto !important;
-    background-position: center, right center !important;
-  }
-
-  #home.hero h2 {
-    font-size: clamp(27px, 7vw, 35px) !important;
-  }
-  /* Make Hero Section more compact — keep heading size unchanged */
-#home.hero {
-  height: auto !important;
-  min-height: 0 !important;
-  padding-top: 12px !important;
-  padding-bottom: 12px !important;
-}
-
-#home.hero .container {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-}
-
-#home.hero .hero-content {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-}
-
-#home.hero .tagline {
-  margin-bottom: 10px !important;
-}
-
-#home.hero .hero-content h2 {
-  /* Keep the existing heading size */
-  margin-top: 8px !important;
-  margin-bottom: 12px !important;
-}
-
-#home.hero .hero-content p {
-  margin-top: 8px !important;
-  margin-bottom: 14px !important;
-  line-height: 1.5 !important;
-}
-
-/* Reduce the large logo in the background */
-#home.hero {
-  background-size: cover, 30% auto !important;
-  background-position: center, right center !important;
-}
-  /* Compact Hero Section — preserve heading font size */
-#home.hero {
-  min-height: unset !important;
-  height: auto !important;
-  padding-top: 8px !important;
-  padding-bottom: 8px !important;
-}
-
-#home.hero .container,
-#home.hero .hero-content {
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
-}
-
-#home.hero .tagline {
-  margin-top: 0 !important;
-  margin-bottom: 8px !important;
-}
-
-#home.hero .hero-content h2 {
-  /* Keep the existing heading font size */
-  margin-top: 8px !important;
-  margin-bottom: 10px !important;
-  line-height: 1.12 !important;
-}
-
-#home.hero .hero-content p {
-  margin-top: 6px !important;
-  margin-bottom: 10px !important;
-  line-height: 1.45 !important;
-}
-
-#home.hero .hero-content .btn {
-  margin-top: 4px !important;
-  margin-bottom: 4px !important;
-}
-
-@media (max-width: 767px) {
-  #home.hero {
-    padding-top: 8px !important;
-    padding-bottom: 8px !important;
-  }
-  /* HEADER: logo 40% larger and aligned to far left */
-header .container.navbar {
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 8px 20px !important;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-header .container.navbar .brand {
-  margin: 0 auto 0 0 !important;
-  display: flex;
-  align-items: center;
-  flex-shrink: 0;
-}
-
-header .container.navbar .brand img {
-  height: 100px !important;
-  width: auto !important;
-  max-width: 220px !important;
-  object-fit: contain;
-  display: block;
-}
-
-/* Navigation boxes */
-header .container.navbar nav {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 8px;
-  margin-left: auto !important;
-  flex-wrap: wrap;
-}
-
-header .container.navbar nav a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 10px;
-  border: 1px solid #dce5ef;
-  border-radius: 10px;
-  background: #f5f8fc;
-  color: #102444;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-/* Add larger boxed icons to menu links */
-header .container.navbar nav a::before {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: #e5efff;
-  color: #102444;
-  font-size: 18px;
-  flex-shrink: 0;
-}
-
-header .container.navbar nav a:nth-child(1)::before { content: "⌂"; }
-header .container.navbar nav a:nth-child(2)::before { content: "♙"; }
-header .container.navbar nav a:nth-child(3)::before { content: "▤"; }
-header .container.navbar nav a:nth-child(4)::before { content: "⚙"; }
-header .container.navbar nav a:nth-child(5)::before { content: "✓"; }
-header .container.navbar nav a:nth-child(6)::before { content: "▣"; }
-header .container.navbar nav a:nth-child(7)::before { content: "☎"; }
-
-header .container.navbar nav a:hover {
-  background: #e8f1ff;
-  border-color: #a9c6f7;
-}
-
-/* Mobile header */
-@media (max-width: 767px) {
-  header .container.navbar {
-    padding: 8px 12px !important;
-    flex-wrap: wrap;
-  }
-
-  header .container.navbar .brand img {
-    height: 80px !important;
-    max-width: 180px !important;
-  }
-
-  header .container.navbar nav {
-    gap: 6px;
-  }
-
-  header .container.navbar nav a {
-    padding: 5px 7px;
-    font-size: 12px;
-  }
-
-  header .container.navbar nav a::before {
-    width: 26px;
-    height: 26px;
-    font-size: 16px;
-  }
-</style>
+  </style>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white">
 
-<!-- HEADER -->
-<header>
-<div class="container navbar">
+  <!-- Top Announcement Bar -->
+  <div class="bg-brand-900 text-slate-200 text-xs py-2 px-4 hidden md:block border-b border-brand-800">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-saffron-400"></i>
+          CIN: U80900PN2023OPC217692 | GSTIN: 27ABKCS1334D1ZJ
+        </span>
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="award" class="w-3.5 h-3.5 text-saffron-400"></i>
+          MKCL ALC (Since 2010) • Rubber Stamps & IndiaMART Pallets
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:9561298384" class="hover:text-saffron-400 transition flex items-center gap-1 font-medium">
+          <i data-lucide="phone" class="w-3 h-3"></i> +91 95612 98384
+        </a>
+        <span class="text-slate-600">|</span>
+        <a href="tel:02164251127" class="hover:text-saffron-400 transition">02164-251127</a>
+      </div>
+    </div>
+  </div>
 
-    <a href="#home" class="brand">
-<a href="#home" class="brand">
-    <img src="swarayee_logo.jpeg" alt="Swarayee Infotech Logo">
-    </a>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 glass-nav border-b border-slate-200/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Circular Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="relative h-14 w-14 rounded-full bg-white p-0.5 shadow-md ring-2 ring-brand-600/20 group-hover:ring-saffron-500 transition shrink-0 overflow-hidden">
+            <img id="brandLogoImg" src="swarayee-logo.png"
+                 onerror="if(this.dataset.step=='1'){this.dataset.step='2';this.src='swarayee_logo.jpeg';}else if(this.dataset.step=='2'){this.style.display='none';document.getElementById('fallback-logo').style.display='flex';}else{this.dataset.step='1';this.src='swarayee-logo.jpg';}"
+                 alt="Swarayee Comps & Infotech Logo"
+                 class="h-full w-full rounded-full object-contain bg-white" />
+            <div id="fallback-logo" style="display:none;" class="h-full w-full rounded-full bg-gradient-to-br from-brand-700 to-saffron-500 text-white font-extrabold text-xl items-center justify-center">
+              S
+            </div>
+          </div>
+          <div>
+            <span class="block font-extrabold text-lg sm:text-xl text-brand-800 tracking-tight leading-none group-hover:text-brand-600 transition">
+              SWARAYEE <span class="text-saffron-500">INFOTECH</span>
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold tracking-wider text-slate-500 uppercase mt-1">
+              Solutions • Support • Success
+            </span>
+          </div>
+        </a>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#courses">Courses</a>
-        <a href="#services">Services</a>
-        <a href="#authorisations">Authorisations</a>
-        <a href="#centers" onclick="document.getElementById('centers').scrollIntoView({behavior:'smooth'}); return false;">Centers</a>
-        <a href="#contact">Contact</a>
-    </nav>
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-semibold text-slate-600">
+          <a href="#home" class="hover:text-brand-600 transition" data-i18n="nav_home">Home</a>
+          <a href="#about" class="hover:text-brand-600 transition" data-i18n="nav_about">Legacy</a>
+          <a href="#courses" class="hover:text-brand-600 transition" data-i18n="nav_courses">Courses</a>
+          <a href="#banking" class="hover:text-brand-600 transition" data-i18n="nav_banking">Banking</a>
+          <a href="#stamps" class="hover:text-brand-600 transition" data-i18n="nav_stamps">Rubber Stamps</a>
+          <a href="#products" class="hover:text-brand-600 transition" data-i18n="nav_products">Wooden Pallets</a>
+          <a href="#gallery" class="hover:text-brand-600 transition" data-i18n="nav_gallery">Gallery</a>
+          <a href="#branches" class="hover:text-brand-600 transition" data-i18n="nav_branches">Branches</a>
+        </nav>
 
-</div>
-</header>
+        <!-- Actions: Language Switcher & CTA -->
+        <div class="flex items-center gap-3">
+          <button id="langToggle" onclick="toggleLanguage()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-700 hover:bg-slate-100 transition shadow-sm" title="Switch Language">
+            <i data-lucide="languages" class="w-4 h-4 text-brand-600"></i>
+            <span id="langLabel">मराठी</span>
+          </button>
 
-<!-- HERO -->
-<section class="hero" id="home">
-<div class="container">
-<div class="hero-content">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-brand-600 to-brand-700 hover:from-brand-700 hover:to-brand-800 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm transition" data-i18n="nav_cta">
+            Enquire Now
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
 
-    <div class="tagline">ज्ञानदीपः प्रगतये</div>
-
-    <h2>
-        Empowering Skills.<br>
-        Building Opportunities.
-    </h2>
-
-    <p>
-        Swarayee Comps &amp; Infotech provides Computer Education,
-        Skill Development, Digital Services, Banking support and
-        Business Services for Students, Professionals and Rural Communities.
-    </p>
-
-    <a href="#courses" class="btn btn-primary">Explore Courses</a>
-    <a href="#contact" class="btn btn-light">Contact Us</a>
-    <a href="https://wa.me/919561298384" class="btn btn-whatsapp">WhatsApp</a>
-
-</div>
-</div>
-</section>
-
-<!-- ABOUT -->
-
-<section id="about">
-<div class="container">
-
-    <div class="section-title">
-        <h2>About Swarayee</h2>
-        <p>शिक्षण • तंत्रज्ञान • डिजिटल सेवा • व्यवसाय सहाय्य</p>
+          <!-- Mobile Menu Button -->
+          <button onclick="toggleMobileMenu()" class="xl:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
     </div>
 
-    <div class="about-grid">
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2.5 shadow-lg">
+      <a href="#home" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_home">Home</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_about">Legacy</a>
+      <a href="#courses" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_courses">Courses</a>
+      <a href="#banking" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_banking">Banking</a>
+      <a href="#stamps" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_stamps">Rubber Stamps</a>
+      <a href="#products" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_products">Wooden Pallets</a>
+      <a href="#gallery" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_gallery">Gallery</a>
+      <a href="#branches" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-slate-700" data-i18n="nav_branches">Branches</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-1.5 text-sm font-semibold text-brand-600" data-i18n="nav_contact">Contact</a>
+    </div>
+  </header>
 
-        <div class="about-text">
+  <!-- Hero Section -->
+  <section id="home" class="hero-gradient relative overflow-hidden pt-14 pb-20 lg:pt-22 lg:pb-28 border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-100 text-brand-700 text-xs font-bold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-saffron-500 animate-pulse"></span>
+            <span data-i18n="hero_badge">Solutions • Support • Success</span>
+          </div>
 
-            <h3>Swarayee Comps And Infotech OPC Pvt. Ltd.</h3>
+          <h1 class="text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-slate-900 tracking-tight leading-[1.15]" data-i18n="hero_title">
+            Empowering Skills. <br class="hidden sm:block" />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-brand-500 to-saffron-500">
+              Building Opportunities.
+            </span>
+          </h1>
 
-            <p>
-                <strong>Swarayee Comps And Infotech OPC Pvt. Ltd.</strong> ची
-                स्थापना <strong>०६ जानेवारी २०२३</strong> रोजी झाली.
-                कंपनीच्या स्थापनेपूर्वीच संगणक शिक्षण व डिजिटल सेवांच्या
-                माध्यमातून आमचा प्रवास सुरू झाला होता.
-            </p>
+          <p class="text-lg text-slate-600 max-w-2xl leading-relaxed" data-i18n="hero_desc">
+            Swarayee Comps & Infotech (OPC) Pvt. Ltd. bridges skill development, citizen banking & digital services, custom rubber stamp making, and industrial B2B wooden pallet supply — empowering students, businesses, and communities across Maharashtra.
+          </p>
 
-            
-            <p>
-                <strong>नोव्हेंबर २०१०</strong> मध्ये
-                <strong>Universal Computers</strong> या Proprietorship
-                व्यवसायाच्या माध्यमातून संगणक शिक्षण क्षेत्रात कामाची सुरुवात
-                झाली. त्या काळात <strong>Computer Basic Course</strong> तसेच
-                <strong>MKCL Authorized Learning Centre (ALC)</strong> म्हणून
-                विद्यार्थ्यांना संगणक प्रशिक्षण देण्यात आले.
-            </p>
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#courses" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-brand-600/25 transition" data-i18n="hero_btn1">
+              Explore Courses
+              <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+            </a>
+            <a href="#stamps" class="inline-flex items-center gap-2 bg-saffron-500 hover:bg-saffron-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-md shadow-saffron-500/20 transition" data-i18n="hero_btn_stamp">
+              <i data-lucide="stamp" class="w-5 h-5"></i>
+              Rubber Stamps
+            </a>
+            <a href="#products" class="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-slate-800 font-semibold px-5 py-3.5 rounded-xl border border-slate-300 shadow-sm transition" data-i18n="hero_btn_pallet">
+              <i data-lucide="package" class="w-5 h-5 text-brand-600"></i>
+              Wooden Pallets
+            </a>
+          </div>
 
-            
-            <p>
-                या दीर्घ अनुभवाच्या आधारावर आज Swarayee Comps And Infotech
-                OPC Pvt. Ltd. मार्फत शिक्षण, कौशल्य विकास, डिजिटल सेवा,
-                तंत्रज्ञान सेवा आणि व्यवसाय सहाय्य या क्षेत्रांमध्ये विविध
-                सेवा उपलब्ध करून देण्याचा प्रयत्न केला जात आहे.
-            </p>
-
-            
-            <p>
-                आमचा उद्देश विद्यार्थी, नोकरी इच्छुक, उद्योजक, व्यवसायिक
-                तसेच ग्रामीण भागातील नागरिकांना उपयुक्त तंत्रज्ञान,
-                कौशल्ये आणि व्यावसायिक सेवा उपलब्ध करून देणे हा आहे.
-            </p>
-
-            
+          <!-- Trust Metrics -->
+          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-slate-200/80 max-w-xl">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-700">15+ Yrs</div>
+              <div class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5" data-i18n="stat_1">Legacy Since Nov 2010</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-saffron-600">2 Districts</div>
+              <div class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5" data-i18n="stat_2">Satara & Ratnagiri Branches</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-700">5 Services</div>
+              <div class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5" data-i18n="stat_3">Edu, Bank, Stamps & B2B</div>
+            </div>
+          </div>
         </div>
 
-        <div class="about-boxes">
-
-            <div class="info-box">
-                <h4>शिक्षण व कौशल्य विकास</h4>
-                <p>
-                    संगणक शिक्षण, व्यावसायिक अभ्यासक्रम आणि
-                    Practical Skill Development.
-                </p>
+        <!-- Right Feature Card with Brand Logo Emblem -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-xl shadow-brand-900/10 border border-slate-200/90 relative">
+            <div class="flex items-center gap-4 pb-5 mb-5 border-b border-slate-100">
+              <img src="swarayee-logo.png"
+                   onerror="if(this.dataset.step=='1'){this.dataset.step='2';this.src='swarayee_logo.jpeg';}else if(this.dataset.step=='2'){this.style.display='none';}else{this.dataset.step='1';this.src='swarayee-logo.jpg';}"
+                   alt="Swarayee Comps & Infotech Emblem"
+                   class="h-16 w-16 rounded-full object-contain bg-white shadow-sm ring-2 ring-saffron-400/50 shrink-0" />
+              <div>
+                <span class="inline-block bg-saffron-100 text-saffron-700 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1">
+                  Govt. Registered OPC Pvt. Ltd.
+                </span>
+                <h3 class="text-lg font-extrabold text-slate-900 leading-snug" data-i18n="card_title">Integrated Service Ecosystem</h3>
+                <p class="text-xs text-slate-500" data-i18n="card_sub">Trusted hub for learning, finance, stamps & B2B supply.</p>
+              </div>
             </div>
 
-            <div class="info-box">
-                <h4>डिजिटल सेवा</h4>
-                <p>
-                    Online Applications, Digital Services आणि
-                    नागरिकांसाठी विविध डिजिटल सहाय्य सेवा.
-                </p>
+            <div class="space-y-3">
+              <a href="#courses" class="flex items-start gap-3.5 p-3 rounded-2xl bg-slate-50 hover:bg-brand-50/70 border border-slate-100 transition">
+                <div class="p-2.5 rounded-xl bg-brand-100 text-brand-700 shrink-0">
+                  <i data-lucide="laptop" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-slate-900" data-i18n="pill_1_t">Computer & Skill Training</h4>
+                  <p class="text-xs text-slate-500 mt-0.5" data-i18n="pill_1_d">MS-CIT, KLiC Courses, Tally & Practical Internships</p>
+                </div>
+              </a>
+
+              <a href="#banking" class="flex items-start gap-3.5 p-3 rounded-2xl bg-slate-50 hover:bg-brand-50/70 border border-slate-100 transition">
+                <div class="p-2.5 rounded-xl bg-saffron-100 text-saffron-600 shrink-0">
+                  <i data-lucide="landmark" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-slate-900" data-i18n="pill_2_t">Banking & Citizen E-Services</h4>
+                  <p class="text-xs text-slate-500 mt-0.5" data-i18n="pill_2_d">AEPS Cash Services, Account Support & Online Applications</p>
+                </div>
+              </a>
+
+              <a href="#stamps" class="flex items-start gap-3.5 p-3 rounded-2xl bg-slate-50 hover:bg-saffron-50/70 border border-slate-100 transition">
+                <div class="p-2.5 rounded-xl bg-brand-100 text-brand-700 shrink-0">
+                  <i data-lucide="stamp" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-slate-900" data-i18n="pill_4_t">Custom Rubber Stamp Making</h4>
+                  <p class="text-xs text-slate-500 mt-0.5" data-i18n="pill_4_d">Self-Inking, Pre-Inked, Round Seals, Date & Signature Stamps</p>
+                </div>
+              </a>
+
+              <a href="#products" class="flex items-start gap-3.5 p-3 rounded-2xl bg-slate-50 hover:bg-saffron-50/70 border border-slate-100 transition">
+                <div class="p-2.5 rounded-xl bg-saffron-100 text-saffron-600 shrink-0">
+                  <i data-lucide="boxes" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-slate-900" data-i18n="pill_3_t">Industrial Wooden Pallets (IndiaMART)</h4>
+                  <p class="text-xs text-slate-500 mt-0.5" data-i18n="pill_3_d">2-Way, 4-Way, Fumigated Pallets & Wooden Pallet Boxes</p>
+                </div>
+              </a>
             </div>
 
-            <div class="info-box">
-                <h4>तंत्रज्ञान सेवा</h4>
-                <p>
-                    Computer, Internet, Printing आणि
-                    Technology संबंधित सेवा व सहाय्य.
-                </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span><strong>Main Center:</strong> Ghogaon (Karad)</span>
+              <a href="#branches" class="text-brand-600 font-bold hover:text-saffron-600 transition">View All Branches →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Corporate Legacy Section -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-600" data-i18n="about_tag">Our Journey & Vision</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight" data-i18n="about_title">
+            Over a Decade of Empowering Youth, Communities & Industries
+          </h2>
+          <p class="text-slate-600 leading-relaxed" data-i18n="about_p1">
+            Our journey began in <strong>November 2010</strong> through <em>Universal Computers</em>, delivering foundational computer courses and serving as an <strong>MKCL Authorized Learning Centre (ALC)</strong>.
+          </p>
+          <p class="text-slate-600 leading-relaxed" data-i18n="about_p2">
+            Building upon years of trust, <strong>Swarayee Comps And Infotech (OPC) Pvt. Ltd.</strong> was incorporated on <strong>06 January 2023</strong> to expand across computer education, banking & citizen digital services, custom rubber stamp manufacturing, and industrial wooden pallet supply.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-3">
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600 shrink-0"></i>
+              <span class="text-sm font-semibold text-slate-800" data-i18n="about_c1">Practical-First Training</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-saffron-500 shrink-0"></i>
+              <span class="text-sm font-semibold text-slate-800" data-i18n="about_c2">Rural Financial Inclusion</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600 shrink-0"></i>
+              <span class="text-sm font-semibold text-slate-800" data-i18n="about_c3">Fast Custom Rubber Stamps</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-saffron-500 shrink-0"></i>
+              <span class="text-sm font-semibold text-slate-800" data-i18n="about_c4">Verified B2B Pallet Trader</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Cards -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex gap-5 items-start">
+            <div class="px-3.5 py-2 rounded-xl bg-brand-600 text-white font-extrabold text-sm shrink-0">2010</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg" data-i18n="tl_1_t">Foundation as Universal Computers</h4>
+              <p class="text-sm text-slate-600 mt-1" data-i18n="tl_1_d">Started in November 2010 with Computer Basic Training and achieved MKCL Authorized Learning Centre (ALC) recognition.</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex gap-5 items-start">
+            <div class="px-3.5 py-2 rounded-xl bg-saffron-500 text-white font-extrabold text-sm shrink-0">2023</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg" data-i18n="tl_2_t">Incorporated as OPC Pvt. Ltd.</h4>
+              <p class="text-sm text-slate-600 mt-1" data-i18n="tl_2_d">Officially registered as Swarayee Comps And Infotech (OPC) Pvt. Ltd. on 06 Jan 2023 (CIN: U80900PN2023OPC217692).</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-900 text-white flex gap-5 items-start shadow-lg">
+            <div class="px-3.5 py-2 rounded-xl bg-saffron-500 text-white font-extrabold text-sm shrink-0">Today</div>
+            <div>
+              <h4 class="font-bold text-lg" data-i18n="tl_3_t">Multi-Domain Regional Leader</h4>
+              <p class="text-sm text-slate-300 mt-1" data-i18n="tl_3_d">Operating in Karad (Satara) & Sangameshwar (Ratnagiri) across IT Education, Banking & E-Services, Custom Rubber Stamps, and Industrial Wooden Pallets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section with Interactive Filter -->
+  <section id="courses" class="py-20 bg-slate-50 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-600" data-i18n="crs_tag">Training Programs</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2" data-i18n="crs_title">Popular Courses & Certifications</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterCourses('all', this)" class="filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white transition">All Programs</button>
+          <button onclick="filterCourses('mkcl', this)" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">MKCL Authorized</button>
+          <button onclick="filterCourses('career', this)" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Accounting & Office</button>
+          <button onclick="filterCourses('skill', this)" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Skill & Internship</button>
+        </div>
+      </div>
+
+      <div id="courseGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="course-card p-6 rounded-2xl border border-slate-200 bg-white card-hover" data-category="mkcl">
+          <span class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-[11px] font-bold mb-4">MKCL Flagship</span>
+          <h3 class="text-xl font-bold text-slate-900">MS-CIT (IT Literacy)</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Maharashtra State Certificate in Information Technology — essential for government jobs, academics, and digital confidence.</p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>Practical + Theory</span>
+            <a href="#contact" class="text-saffron-600 font-bold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="course-card p-6 rounded-2xl border border-slate-200 bg-white card-hover" data-category="mkcl">
+          <span class="inline-block px-3 py-1 rounded-full bg-saffron-100 text-saffron-600 text-[11px] font-bold mb-4">MKCL Career Track</span>
+          <h3 class="text-xl font-bold text-slate-900">MKCL KLiC Courses</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Job-ready modular courses including KLiC Tally, DTP, Web Designing, Data Entry, Excel Mastery, and IT Hardware.</p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>Modular Diplomas</span>
+            <a href="#contact" class="text-saffron-600 font-bold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="course-card p-6 rounded-2xl border border-slate-200 bg-white card-hover" data-category="career">
+          <span class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-[11px] font-bold mb-4">Accounting & Finance</span>
+          <h3 class="text-xl font-bold text-slate-900">TallyPrime with GST</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Complete computerized accounting, GST billing, inventory management, TDS, and business financial reporting.</p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>Hands-on Projects</span>
+            <a href="#contact" class="text-saffron-600 font-bold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="course-card p-6 rounded-2xl border border-slate-200 bg-white card-hover" data-category="career">
+          <span class="inline-block px-3 py-1 rounded-full bg-saffron-100 text-saffron-600 text-[11px] font-bold mb-4">Office Productivity</span>
+          <h3 class="text-xl font-bold text-slate-900">Computer Basic & MS-Office</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Foundational computer skills, Marathi/English Typing basics, Word, Advanced Excel, PowerPoint & Internet operations.</p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>Beginner Friendly</span>
+            <a href="#contact" class="text-saffron-600 font-bold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="course-card p-6 rounded-2xl border border-slate-200 bg-white card-hover" data-category="skill">
+          <span class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-[11px] font-bold mb-4">Industry Partner</span>
+          <h3 class="text-xl font-bold text-slate-900">Work-Based Learning Internships</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Real-world practical exposure for students as an MKCL IP Partner for Skill Development Trainer & Computer Faculty roles.</p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>Stipend & Experience</span>
+            <a href="#contact" class="text-saffron-600 font-bold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="course-card p-6 rounded-2xl border border-slate-200 bg-white card-hover" data-category="skill">
+          <span class="inline-block px-3 py-1 rounded-full bg-saffron-100 text-saffron-600 text-[11px] font-bold mb-4">Skill Development</span>
+          <h3 class="text-xl font-bold text-slate-900">Digital Entrepreneurship & DTP</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Graphic design fundamentals, Photoshop, CorelDraw, online service center management & freelancing readiness.</p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>Self-Employment Focus</span>
+            <a href="#contact" class="text-saffron-600 font-bold hover:underline">Enquire →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banking & Digital Citizen Services Details -->
+  <section id="banking" class="py-20 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-saffron-600">
+            <i data-lucide="landmark" class="w-4 h-4"></i>
+            <span data-i18n="bnk_tag">Banking & Citizen Services</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight" data-i18n="bnk_title">
+            Local Banking Support & Digital Citizen Point
+          </h2>
+          <p class="text-slate-600 leading-relaxed" data-i18n="bnk_desc">
+            No need to wait in long bank queues or travel far for everyday banking and e-governance tasks. Our center provides fast, secure, and transparent financial and digital assistance for rural and semi-urban citizens.
+          </p>
+
+          <div class="p-5 rounded-2xl bg-brand-50 border border-brand-100 space-y-2">
+            <div class="font-bold text-brand-900 text-sm flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-5 h-5 text-brand-600"></i>
+              <span data-i18n="bnk_box_t">Safe, Aadhaar-Verified Assistance</span>
+            </div>
+            <p class="text-xs text-brand-800 leading-relaxed" data-i18n="bnk_box_d">
+              Instant biometric verification, printed transaction receipts, and complete privacy for all banking and government portal applications.
+            </p>
+          </div>
+
+          <a href="https://wa.me/919561298384?text=Hello,%20I%20need%20information%20about%20Banking%20and%20Digital%20Services." target="_blank" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition text-sm" data-i18n="bnk_cta">
+            Enquire About Banking Services
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 card-hover">
+            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+              <i data-lucide="fingerprint" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-1.5" data-i18n="b1_t">AEPS Cash Services</h4>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="b1_d">
+              Aadhaar Enabled Payment System (AEPS) for instant Cash Withdrawal, Balance Enquiry, and Mini Statement using fingerprint authentication across major banks.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 card-hover">
+            <div class="w-11 h-11 rounded-xl bg-saffron-100 text-saffron-600 flex items-center justify-center mb-4">
+              <i data-lucide="send" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-1.5" data-i18n="b2_t">Money Transfer & Deposits</h4>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="b2_d">
+              Fast Domestic Money Transfer (DMT) to any bank account in India, cash deposit support, and UPI / digital payment guidance.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 card-hover">
+            <div class="w-11 h-11 rounded-xl bg-saffron-100 text-saffron-600 flex items-center justify-center mb-4">
+              <i data-lucide="user-plus" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-1.5" data-i18n="b3_t">Account & DBT Support</h4>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="b3_d">
+              Guidance for Savings Account opening, Aadhaar-NPCI seeding check for Govt. DBT schemes (PM-KISAN, Ladki Bahin, Scholarships), and KYC updates.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 card-hover">
+            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+              <i data-lucide="receipt" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-bold text-slate-900 text-base mb-1.5" data-i18n="b4_t">Utility Bills & Citizen E-Services</h4>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="b4_d">
+              Electricity bill payments, FASTag recharge, PAN card applications, exam/scholarship form filling, and citizen document assistance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION: Custom Rubber Stamp Service -->
+  <section id="stamps" class="py-20 bg-gradient-to-br from-brand-50 via-white to-saffron-50/60 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center mb-12">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron-100 text-saffron-600 text-xs font-bold">
+            <i data-lucide="stamp" class="w-3.5 h-3.5"></i>
+            <span data-i18n="stm_tag">Custom Office & Business Stationery</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900" data-i18n="stm_title">
+            Fast & Precision Rubber Stamp Making Service
+          </h2>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base" data-i18n="stm_desc">
+            Get crisp, long-lasting custom rubber stamps designed and delivered quickly for Companies, Shops, Schools, Gram Panchayats, Hospitals, Doctors, Advocates, and Banks — in both English and Marathi fonts.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1 text-xs font-bold text-brand-800">
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-brand-100 shadow-sm">✓ Same-Day / Fast Delivery</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-brand-100 shadow-sm">✓ English & Marathi Typography</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white border border-brand-100 shadow-sm">✓ Custom Logo & Signature Support</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white">
+            <img src="https://images.pexels.com/photos/3839649/pexels-photo-3839649.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 onerror="this.src='https://images.unsplash.com/photo-1619418602850-35ad20aa1700?auto=format&fit=crop&w=800&q=80'"
+                 alt="Custom Wooden & Office Rubber Stamps"
+                 class="w-full h-56 object-cover" />
+          </div>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Stamp Type 1 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+              <i data-lucide="stamp" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 text-lg mb-1.5" data-i18n="st1_t">Self-Inking Stamps</h3>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="st1_d">
+              Built-in ink pad mechanism for clean, fast, one-hand stamping. Best for invoices, bank cheques, address blocks & office counters.
+            </p>
+          </div>
+          <button onclick="orderStamp('Self-Inking Rubber Stamp')" class="mt-5 w-full bg-brand-600 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> <span data-i18n="st_btn">Order on WhatsApp</span>
+          </button>
+        </div>
+
+        <!-- Stamp Type 2 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-saffron-100 text-saffron-600 flex items-center justify-center mb-4">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 text-lg mb-1.5" data-i18n="st2_t">Pre-Inked (Sun) Stamps</h3>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="st2_d">
+              Laser-sharp HD impression quality with 5,000+ prints per refill. Ideal for company logos, doctor prescriptions & crisp signatures.
+            </p>
+          </div>
+          <button onclick="orderStamp('Pre-Inked / Sun Rubber Stamp')" class="mt-5 w-full bg-brand-600 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> <span data-i18n="st_btn">Order on WhatsApp</span>
+          </button>
+        </div>
+
+        <!-- Stamp Type 3 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+              <i data-lucide="circle-dot" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 text-lg mb-1.5" data-i18n="st3_t">Round & Official Seals</h3>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="st3_d">
+              Standard circular seals for Pvt. Ltd. / OPC companies, Trusts, Schools, Gram Panchayats, Proprietary firms & Authorized Signatories.
+            </p>
+          </div>
+          <button onclick="orderStamp('Round Official Company Seal')" class="mt-5 w-full bg-brand-600 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> <span data-i18n="st_btn">Order on WhatsApp</span>
+          </button>
+        </div>
+
+        <!-- Stamp Type 4 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-saffron-100 text-saffron-600 flex items-center justify-center mb-4">
+              <i data-lucide="calendar-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 text-lg mb-1.5" data-i18n="st4_t">Polymer, Date & GST Stamps</h3>
+            <p class="text-xs text-slate-600 leading-relaxed" data-i18n="st4_d">
+              Affordable traditional handle stamps, rotating Date / Received / Paid stamps, GST number blocks & custom pocket stamps.
+            </p>
+          </div>
+          <button onclick="orderStamp('Polymer / Date / GST Stamp')" class="mt-5 w-full bg-brand-600 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> <span data-i18n="st_btn">Order on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IndiaMART Product Catalog (Wooden Pallets & Boxes) -->
+  <section id="products" class="py-20 bg-slate-50 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-saffron-100 text-saffron-600 text-xs font-bold mb-3">
+            <i data-lucide="package-check" class="w-3.5 h-3.5"></i>
+            <span>IndiaMART Verified Trader & Wholesaler • Satara</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900" data-i18n="ind_title">
+            Industrial Wooden Pallets & Packaging Catalog
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="ind_sub">
+            High-strength industrial wooden pallets, fumigated export pallets, and wooden pallet boxes for manufacturing, logistics, warehousing, and retail supply across Maharashtra.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterProducts('all', this)" class="prod-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white transition">All Pallets (7)</button>
+          <button onclick="filterProducts('industrial', this)" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Standard Pallets</button>
+          <button onclick="filterProducts('fumigated', this)" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Fumigated / Export</button>
+          <button onclick="filterProducts('boxes', this)" class="prod-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Boxes & Used Pallets</button>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="industrial">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546412192/NV/UN/UM/20382370/3x4-feet-industrial-wooden-pallets-500x500.jpeg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>3x4 Ft Wooden Pallet</text></svg>'" alt="3x4 Feet Industrial Wooden Pallets" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-brand-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">4-Way Entry</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">3x4 Feet Industrial Wooden Pallets</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 700 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Heavy-duty 4-way entry pallet ideal for forklift handling, warehouse racking & logistics.</p>
+            </div>
+            <button onclick="quoteProduct('3x4 Feet Industrial Wooden Pallets (₹700/Piece)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="fumigated">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546346460/NY/IS/VJ/20382370/fumigated-wooden-pallets-500x500.jpg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>2.5x5 Ft Fumigated Pallet</text></svg>'" alt="2.5x5 Feet Fumigated Wooden Pallets" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-saffron-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Export / Debarked</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">2.5x5 Feet Fumigated Wooden Pallets</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 1,500 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Debarked & fumigated export-grade wooden pallets suitable for pharma, food & global shipping.</p>
+            </div>
+            <button onclick="quoteProduct('2.5x5 Feet Fumigated Wooden Pallets (₹1,500/Piece)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="boxes">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546349785/QN/LA/BY/20382370/wooden-pallet-box-500x500.jpeg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>Wooden Pallet Box</text></svg>'" alt="Wooden Pallet Box" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-saffron-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Heavy Packaging</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">Industrial Wooden Pallet Box</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 1,000 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Closed wooden crate / pallet box built for safe machinery, automotive & bulk cargo transit.</p>
+            </div>
+            <button onclick="quoteProduct('Industrial Wooden Pallet Box (₹1,000/Piece)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="industrial">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546369379/VL/XZ/EU/20382370/industrial-wooden-pallets-500x500.jpeg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>2.5x4 Ft Wooden Pallet</text></svg>'" alt="2.5x4 Feet Industrial Wooden Pallets" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-brand-800 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">2-Way Entry</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">2.5x4 Feet Industrial Wooden Pallets</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 480 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Sturdy two-way entry pallet engineered for factory floor stacking & pallet jack transport.</p>
+            </div>
+            <button onclick="quoteProduct('2.5x4 Feet Industrial Wooden Pallets (₹480/Piece)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="industrial">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546408545/ZG/CU/PQ/20382370/two-ways-wooden-pallet-500x500.jpeg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>1.5x2 Ft Wooden Pallet</text></svg>'" alt="1.5x2 Feet Industrial Wooden Pallets" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-brand-800 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Compact Size</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">1.5x2 Ft & 2x4 Ft Wooden Pallets</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 430 – ₹ 450 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Compact 2-way wooden pallets (2x4 ft @ ₹430, 1.5x2 ft @ ₹450) for retail & storage racks.</p>
+            </div>
+            <button onclick="quoteProduct('1.5x2 Ft / 2x4 Ft Industrial Wooden Pallets (₹430-450)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="industrial">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546352772/UK/LH/TA/20382370/img-20250918-wa0133-500x500.jpeg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>4x4.5 Ft / 1.5x4 Ft Pallet</text></svg>'" alt="4x4.5 Feet Industrial Wooden Pallet" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-brand-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Large Base</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">4x4.5 Ft & 1.5x4 Ft Wooden Pallets</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 600 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Wide-surface industrial pallets crafted from quality wood for heavy industrial bulk goods.</p>
+            </div>
+            <button onclick="quoteProduct('4x4.5 Ft / 1.5x4 Ft Industrial Wooden Pallet (₹600/Piece)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden card-hover flex flex-col" data-pcat="boxes">
+          <div class="h-48 bg-slate-100 relative overflow-hidden">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546355244/ON/OS/SX/20382370/industrial-wooden-pallets-500x500.jpg" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect width=%22400%22 height=%22300%22 fill=%22%23f1f5f9%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2364748b%22 font-family=%22sans-serif%22 font-size=%2216%22 font-weight=%22bold%22>2x3 Ft Used Wooden Pallet</text></svg>'" alt="2x3 Feet Industrial Used Wooden Pallets" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Cost Effective</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-base">2x3 Feet Used Wooden Pallets</h3>
+              <div class="text-xl font-extrabold text-brand-600 mt-1.5">₹ 530 <span class="text-xs font-medium text-slate-500">/ Piece</span></div>
+              <p class="text-xs text-slate-500 mt-2">Quality-checked industrial used wooden pallets offering maximum durability at budget pricing.</p>
+            </div>
+            <button onclick="quoteProduct('2x3 Feet Industrial Used Wooden Pallets (₹530/Piece)')" class="mt-4 w-full bg-brand-700 hover:bg-saffron-500 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Get Best Quote
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-br from-brand-900 to-brand-700 text-white rounded-2xl p-6 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-saffron-500 text-white flex items-center justify-center mb-4">
+              <i data-lucide="truck" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2" data-i18n="bulk_t">Custom Sizes & Bulk Orders</h3>
+            <p class="text-xs text-slate-200 leading-relaxed" data-i18n="bulk_d">
+              Need custom pallet dimensions or wholesale truckload supply for MIDC factories, warehouses, or cold storages? Contact us for GST invoicing & fast dispatch.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-brand-600 space-y-2 text-xs text-slate-200">
+            <div>✓ GST Billing Available (27ABKCS1334D1ZJ)</div>
+            <div>✓ Satara / Karad / Maharashtra Supply</div>
+            <button onclick="quoteProduct('Bulk / Custom Size Wooden Pallet Requirement')" class="mt-3 w-full bg-saffron-500 hover:bg-saffron-600 text-white font-bold py-2.5 px-4 rounded-xl transition">
+              Request Bulk Quotation →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Photo Gallery with Indian People & Verified Images -->
+  <section id="gallery" class="py-20 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-600" data-i18n="gal_tag">Visual Showcase</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2" data-i18n="gal_title">Center, Training & Warehouse Gallery</h2>
+          <p class="text-slate-500 text-sm mt-1" data-i18n="gal_sub">Click any photo to view full size.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterGallery('all', this)" class="gal-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white transition">All Photos</button>
+          <button onclick="filterGallery('training', this)" class="gal-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Indian Learners & Center</button>
+          <button onclick="filterGallery('pallets', this)" class="gal-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Pallets & Rubber Stamps</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Indian Students Learning Together -->
+        <div class="gal-item group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-64 cursor-pointer" data-gcat="training" onclick="openLightbox(this)">
+          <img src="classroom.jpg" onerror="this.src='https://images.pexels.com/photos/4308097/pexels-photo-4308097.jpeg?auto=compress&cs=tinysrgb&w=800'" alt="Indian Students Computer Training & MKCL Study" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-900/90 via-transparent to-transparent flex items-end p-5">
+            <div class="text-white">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-saffron-400">MKCL Authorized Center</span>
+              <h4 class="font-bold text-sm mt-0.5">Practical Computer & MS-CIT Learning</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Indian Professional / Career Student Working on Laptop -->
+        <div class="gal-item group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-64 cursor-pointer" data-gcat="training" onclick="openLightbox(this)">
+          <img src="lab1.jpg" onerror="this.src='https://images.pexels.com/photos/4307856/pexels-photo-4307856.jpeg?auto=compress&cs=tinysrgb&w=800'" alt="Indian Youth Skill Development & Work-Based Internship" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-900/90 via-transparent to-transparent flex items-end p-5">
+            <div class="text-white">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-saffron-400">Skill & Internships</span>
+              <h4 class="font-bold text-sm mt-0.5">Career-Ready IT & Tally Training</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Indian Center Executive / Citizen Support -->
+        <div class="gal-item group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-64 cursor-pointer" data-gcat="training" onclick="openLightbox(this)">
+          <img src="center.jpg" onerror="this.src='https://images.pexels.com/photos/4307884/pexels-photo-4307884.jpeg?auto=compress&cs=tinysrgb&w=800'" alt="Indian Citizen Banking & Digital Services Support" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-900/90 via-transparent to-transparent flex items-end p-5">
+            <div class="text-white">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-saffron-400">Citizen Helpdesk</span>
+              <h4 class="font-bold text-sm mt-0.5">Friendly Local Banking & E-Services Support</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rubber Stamp Photo -->
+        <div class="gal-item group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-64 cursor-pointer" data-gcat="pallets" onclick="openLightbox(this)">
+          <img src="stamps.jpg" onerror="this.src='https://images.pexels.com/photos/3839649/pexels-photo-3839649.jpeg?auto=compress&cs=tinysrgb&w=800'" alt="Custom Rubber Stamps & Office Seals" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-900/90 via-transparent to-transparent flex items-end p-5">
+            <div class="text-white">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-saffron-400">Office Stationery</span>
+              <h4 class="font-bold text-sm mt-0.5">Custom Self-Inking & Official Rubber Stamps</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wooden Pallets Stock -->
+        <div class="gal-item group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-64 cursor-pointer" data-gcat="pallets" onclick="openLightbox(this)">
+          <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546379038/KQ/ID/JW/20382370/fumigated-wooden-pallets-1000x1000.png" alt="Fumigated Industrial Wooden Pallets Warehouse" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-900/90 via-transparent to-transparent flex items-end p-5">
+            <div class="text-white">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-saffron-400">Warehouse Stock</span>
+              <h4 class="font-bold text-sm mt-0.5">Fumigated & Export Wooden Pallets</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wooden Pallet Box -->
+        <div class="gal-item group relative rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-64 cursor-pointer" data-gcat="pallets" onclick="openLightbox(this)">
+          <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/546349785/QN/LA/BY/20382370/wooden-pallet-box-500x500.jpeg" alt="Heavy Duty Wooden Pallet Box" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-900/90 via-transparent to-transparent flex items-end p-5">
+            <div class="text-white">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-saffron-400">Packaging Boxes</span>
+              <h4 class="font-bold text-sm mt-0.5">Heavy-Duty Wooden Pallet Boxes</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branches & Locations Section -->
+  <section id="branches" class="py-20 bg-brand-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-saffron-400" data-i18n="br_tag">Our Presence</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2" data-i18n="br_title">Branches & Corporate Offices</h2>
+        <p class="text-slate-300 mt-3 text-sm" data-i18n="br_sub">Serving students, citizens, and businesses across Satara and Ratnagiri districts.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-brand-800/80 border border-brand-700 p-7 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-saffron-400 uppercase tracking-wider mb-3">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Main Branch (Satara)
+            </div>
+            <h3 class="text-xl font-bold mb-3">Ghogaon – Karad Center</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Near Gurukul School, Ghogaon,<br>
+              Tal. Karad, Dist. Satara,<br>
+              Maharashtra – 415111
+            </p>
+          </div>
+          <a href="https://maps.google.com/?q=Ghogaon+Karad+Satara+415111" target="_blank" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-saffron-400 hover:text-saffron-100">
+            View on Google Maps <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="bg-brand-800/80 border border-brand-700 p-7 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-saffron-400 uppercase tracking-wider mb-3">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Konkan Branch (Ratnagiri)
+            </div>
+            <h3 class="text-xl font-bold mb-3">Dabhole Bk. – Sangameshwar</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Main Stop, Lanja Phata,<br>
+              Dabhole Bk., Tal. Sangameshwar,<br>
+              Dist. Ratnagiri, Maharashtra – 415803
+            </p>
+          </div>
+          <a href="https://maps.google.com/?q=Dabhole+Bk+Sangameshwar+Ratnagiri+415803" target="_blank" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-saffron-400 hover:text-saffron-100">
+            View on Google Maps <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="bg-brand-800/80 border border-brand-700 p-7 rounded-2xl flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-saffron-400 uppercase tracking-wider mb-3">
+              <i data-lucide="building-2" class="w-4 h-4"></i> Registered Office & Trading Hub
+            </div>
+            <h3 class="text-xl font-bold mb-3">Corporate Head Office (Ond)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Balsiddha Saw Mill, Birobanagar,<br>
+              Ond, Tal. Karad, Dist. Satara,<br>
+              Maharashtra – 415111
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-brand-700 text-xs text-slate-300 space-y-1">
+            <div><strong>CIN:</strong> U80900PN2023OPC217692</div>
+            <div><strong>GSTIN:</strong> 27ABKCS1334D1ZJ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-600" data-i18n="cnt_tag">Get In Touch</span>
+          <h2 class="text-3xl font-extrabold text-slate-900" data-i18n="cnt_title">Connect with Swarayee Infotech</h2>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="cnt_sub">
+            Have questions about MKCL admissions, banking support, custom rubber stamps, or bulk wooden pallet orders? Reach out to our team directly.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <a href="tel:9561298384" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-saffron-400 transition">
+              <div class="p-3 rounded-xl bg-brand-50 text-brand-600">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 font-semibold">Mobile / WhatsApp</div>
+                <div class="text-base font-bold text-slate-900">+91 95612 98384 / 94213 91077</div>
+              </div>
+            </a>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+              <div class="p-3 rounded-xl bg-saffron-50 text-saffron-600">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 font-semibold">Office Landline</div>
+                <div class="text-base font-bold text-slate-900">02164-251127 · 02164-299799</div>
+              </div>
             </div>
 
-            <div class="info-box">
-                <h4>व्यवसाय सहाय्य</h4>
-                <p>
-                    Individuals, Entrepreneurs आणि Businesses साठी
-                    विविध व्यावसायिक सहाय्य सेवा.
-                </p>
-            </div>
-
-        </div>
-    </div>
-
-    <div class="about-journey">
-
-        <h3>आमचा प्रवास</h3>
-
-        <div class="journey-item">
-            <strong>नोव्हेंबर २०१०</strong>
-            <span>
-                Universal Computers या Proprietorship व्यवसायाच्या माध्यमातून
-                संगणक शिक्षण क्षेत्रात सुरुवात.
-            </span>
-        </div>
-
-        
-        <div class="journey-item">
-            <strong>२०१० नंतर</strong>
-            <span>
-                Computer Basic Course आणि MKCL Authorized Learning Centre
-                (ALC) च्या माध्यमातून संगणक शिक्षण व कौशल्य विकास.
-            </span>
-        </div>
-
-        
-        <div class="journey-item">
-            <strong>०६ जानेवारी २०२३</strong>
-            <span>
-                Swarayee Comps And Infotech OPC Pvt. Ltd. ची स्थापना.
-            </span>
-        </div>
-
-        <div class="journey-item">
-            <strong>आज</strong>
-            <span>
-                शिक्षण, कौशल्य विकास, डिजिटल सेवा, तंत्रज्ञान सेवा आणि
-                व्यवसाय सहाय्य या क्षेत्रांमध्ये कार्य विस्तार.
-            </span>
-        </div>
-
-    </div>
-
-<!-- FOUNDER & DIRECTOR -->
-<div class="founder-director" style="margin:35px 0; padding:28px; background:#f8fbff; border:1px solid #e3ebf5; border-radius:16px; box-shadow:0 5px 18px rgba(0,0,0,.06);">
-
-    <h3 style="margin-bottom:20px; color:#123b70;">संस्थापक व संचालक</h3>
-
-    <div class="founder-content">
-
-        <div class="founder-details">
-
-            <h4 style="font-size:24px; color:#123b70; margin-bottom:6px;">
-    श्री. सागर बबनराव शेवाळे
-</h4>
-
-            <p class="founder-experience" style="font-weight:600; color:#0b5cab; margin-bottom:15px;">
-                बँकिंग क्षेत्रातील १५+ वर्षांचा व्यावसायिक अनुभव
-            </p>
-
-            <p>
-                श्री. सागर बबनराव शेवाळे हे Swarayee Comps And Infotech
-                OPC Pvt. Ltd. चे संस्थापक व संचालक आहेत.
-            </p>
-
-            <p>
-                बँकिंग, डिजिटल सेवा, संगणक शिक्षण आणि व्यवसाय सहाय्य
-                या क्षेत्रातील व्यावहारिक अनुभवाच्या आधारावर
-                शिक्षण, कौशल्य विकास आणि तंत्रज्ञानाच्या माध्यमातून
-                विद्यार्थी, युवक, उद्योजक आणि ग्रामीण भागातील नागरिकांसाठी
-                नवीन संधी निर्माण करण्याचा त्यांचा प्रयत्न आहे.
-            </p>
-
-            <p>
-                विश्वासार्ह सेवा, कौशल्याधारित शिक्षण आणि
-                तंत्रज्ञानाचा प्रभावी वापर यांना केंद्रस्थानी ठेवून
-                Swarayee च्या कार्याचा सातत्याने विस्तार करण्याची
-                त्यांची दिशा आहे.
-            </p>
-
-        </div>
-
-    </div>
-
-</div>
-  
-    <div class="about-mission">
-
-        <h3>आमचे ध्येय</h3>
-
-        
-        <p>
-            तंत्रज्ञान आणि कौशल्य शिक्षणाच्या माध्यमातून विद्यार्थ्यांना,
-            युवकांना, उद्योजकांना आणि ग्रामीण भागातील नागरिकांना
-            सक्षम बनवणे आणि त्यांना प्रगतीच्या नवीन संधी उपलब्ध करून देणे.
-        </p>
-
-
-        
-        <h3>आमचा दृष्टिकोन</h3>
-
-        <p>
-            शिक्षण, तंत्रज्ञान आणि डिजिटल सेवांचा प्रभावी वापर करून
-            ग्रामीण व शहरी भागातील नागरिकांसाठी विश्वासार्ह,
-            सुलभ आणि गुणवत्तापूर्ण सेवा उपलब्ध करून देणे.
-        </p>
-
-
-        
-        <h3>आमची मूल्ये</h3>
-
-        <p>
-            विश्वास • पारदर्शकता • गुणवत्ता • जबाबदारी • नवोपक्रम •
-            सातत्यपूर्ण विकास
-        </p>
-
-
-        
-        <h3>आमचा संदेश</h3>
-
-        <p>
-            <strong>“ज्ञानातून कौशल्याकडे आणि कौशल्यातून प्रगतीकडे.”</strong>
-        </p>
-
-
-        
-        <p>
-            <strong>ज्ञानदीपः प्रगतये</strong>
-        </p>
-
-    </div>
-
-</div>
-</section>
-<!-- SERVICES -->
-<section id="services">
-<div class="container">
-
-    <div class="section-title">
-        <h2>Our Services</h2>
-        <p>Reliable Digital and Business Support Services</p>
-    </div>
-
-    <div class="cards">
-
-        <div class="card">
-            <div class="card-icon">🌐</div>
-            <h3>Digital Services</h3>
-            <p>Digital Assistance and Online Service support.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">🏦</div>
-            <h3>Banking Support</h3>
-            <p>Support for Banking-related Digital and service activities.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">📝</div>
-            <h3>Online Applications</h3>
-            <p>Assistance with Online Forms, Applications and Registrations.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">📦</div>
-            <h3>Courier Services</h3>
-            <p>Courier Booking and related customer support.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">🖨️</div>
-            <h3>Printing &amp; Xerox</h3>
-            <p>Printing, Scanning, Xerox and Document services.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">🔖</div>
-            <h3>Rubber Stamp</h3>
-            <p>Custom Rubber Stamp preparation for Business and Office use.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">✒️</div>
-            <h3>Pre-Inked Stamp</h3>
-            <p>Professional Pre-inked Stamps for convenient daily use.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">💼</div>
-            <h3>Business Support</h3>
-            <p>Digital and Administrative support for Businesses and Professionals.</p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">🛡️</div>
-            <h3>NPAV Authorised Distributor</h3>
-            <p>
-                Authorised NPAV Distributor<br>
-                <strong>Distributor Code: Y-111</strong>
-            </p>
-        </div>
-
-    </div>
-</div>
-</section>
-
-    <section class="section" id="authorisations">
-
-<div class="container">
-
-    <div class="section-title">
-        <h2>Authorisations &amp; Centres</h2>
-        <p>Our training centres and authorised services</p>
-    </div>
-
-    <div class="cards">
-
-        <div class="card">
-            <div class="card-icon">🎓</div>
-            <h3>MKCL KLiC Course Centre</h3>
-            <p>
-                Skill-oriented KLiC courses and practical
-                computer education for career development.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">💻</div>
-            <h3>MS-CIT Centre</h3>
-            <p>
-                Computer literacy and digital skills training
-                for students, job seekers and professionals.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="card-icon">🛡️</div>
-            <h3>NPAV Authorised Distributor</h3>
-            <p>
-                Authorised NPAV Distributor<br />
-                <strong>Distributor Code: Y-111</strong>
-            </p>
-        </div>
-
-    </div>
-</div>
-</section>
-    
-<!-- WHY SWARAYEE -->
-<section class="why">
-<div class="container">
-
-    <div class="section-title">
-        <h2>Why Swarayee?</h2>
-        <p>Focused on Practical Learning and Accessible services</p>
-    </div>
-
-    <div class="why-grid">
-
-        <div class="why-card">
-            <strong>Practical Learning</strong>
-            <span>Learn Skills useful for Real-World Work.</span>
-        </div>
-
-        <div class="why-card">
-            <strong>Multiple Services</strong>
-            <span>Education and Digital Services under One Roof.</span>
-        </div>
-
-        <div class="why-card">
-            <strong>Rural Focus</strong>
-            <span>Creating opportunities closer to Local Communities.</span>
-        </div>
-
-        <div class="why-card">
-            <strong>Professional Support</strong>
-            <span>Friendly assistance for Students and Customers.</span>
-        </div>
-
-    </div>
-</div>
-</section>
-
-<!-- CENTERS -->
-<section id="centers">
-<div class="centers">
-
-    <!-- =========================
-         BRANCH – UNDALE
-         ========================= -->
-    <div class="center-card">
-
-        <h3>Branch – Undale</h3>
-
-        <p><strong>Address:</strong></p>
-        <p>Opp. Bachpan Play School</p>
-        <p>Undale, Tal. Karad</p>
-        <p>Dist. Satara, Maharashtra – 415111</p>
-
-        <a
-            href="https://www.google.com/maps/dir/?api=1&destination=SWARAYEE+COMPS+AND+INFOTECH%2C+Undale%2C+Maharashtra+415111&destination_place_id=ChIJg_jDKgCbwTsRuUvvR9h55-g&travelmode=driving"
-            target="_blank"
-            class="map-btn"
-        >
-            Directions
-        </a>
-
-        <a
-            href="https://www.google.com/maps/search/?api=1&query=SWARAYEE+COMPS+AND+INFOTECH&query_place_id=ChIJg_jDKgCbwTsRuUvvR9h55-g"
-            target="_blank"
-            class="map-btn"
-        >
-            View on Google Maps
-        </a>
-
-    </div>
-
-
-    <!-- =========================
-         BRANCH – GHOGAON
-         ========================= -->
-    <div class="center-card">
-
-        <h3>Branch – Ghogaon</h3>
-
-        <p><strong>Address:</strong></p>
-        <p>Near Gurukul School</p>
-        <p>Ghogaon, Tal. Karad</p>
-        <p>Dist. Satara, Maharashtra – 415111</p>
-
-        <a
-            href="https://www.google.com/maps/dir/?api=1&destination=SWARAYEE+COMPS+AND+INFOTECH%2C+Ghogaon%2C+Maharashtra+415111&destination_place_id=ChIJGxoAQ_ObwTsRH-ZzNI2oXRw&travelmode=driving"
-            target="_blank"
-            class="map-btn"
-        >
-            Directions
-        </a>
-
-        <a
-            href="https://www.google.com/maps/search/?api=1&query=SWARAYEE+COMPS+AND+INFOTECH&query_place_id=ChIJGxoAQ_ObwTsRH-ZzNI2oXRw"
-            target="_blank"
-            class="map-btn"
-        >
-            View on Google Maps
-        </a>
-
-    </div>
-
-
-    <!-- =========================
-         BRANCH – DABHOLE BK.
-         ========================= -->
-   <div class="center-card">
-
-    <h3>Branch – Dabhole Bk.</h3>
-
-    <p><strong>Address:</strong></p>
-    <p>Main Stop, Lanja Phata</p>
-    <p>Dabhole Bk., Tal. Sangameshwar</p>
-    <p>Dist. Ratnagiri, Maharashtra – 415803</p>
-
-   <a
-    href="https://www.google.com/maps/dir/?api=1&destination=16.9698358%2C73.633193&travelmode=driving"
-    target="_blank"
-    class="map-btn"
->
-   Directions
-</a>
-
-<a
-    href="https://www.google.com/maps/search/?api=1&query=16.9698358%2C73.633193"
-    target="_blank"
-    class="map-btn"
->
-    View on Google Maps
-</a>
-
-</div>
-   
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-<div class="container">
-
-    <div class="section-title">
-        <h2>Contact Us</h2>
-        <p>Get in touch with Swarayee Comps &amp; Infotech</p>
-    </div>
-
-    <div class="contact-grid">
-
-        <div class="contact-card">
-            <h4>Mobile / WhatsApp</h4>
-            <p>
-                <a href="tel:+919561298384">9561298384</a>
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <h4>Mobile</h4>
-            <p>
-                <a href="tel:+919421391077">9421391077</a>
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <h4>Landline</h4>
-            <p>
-                <a href="tel:02164251127">02164-251127</a>
-            </p>
-            <p>
-                <a href="tel:02164299799">02164-299799</a>
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <h4>Website</h4>
-            <p>
-                swarayeeinfotech.com
-            </p>
-        </div>
-<div class="contact-card">
-    <h4>Corporate Information</h4>
-    <p>
-        <strong>CIN:</strong><br>
-        U80900PN2023OPC217692
-    </p>
-    <p style="margin-top:10px;">
-        <strong>GSTIN:</strong><br>
-        27ABKCS1334D1ZJ
-    </p>
-</div>
-
-<div class="contact-card">
-    <h4>Registered Office</h4>
-    <p>
-        Balsiddha Saw Mill,<br>
-        Birobanagar, Ond,<br>
-        Tal. Karad,<br>
-        Dist. Satara,<br>
-        Maharashtra – 415111
-    </p>
-</div>
-    </div>
-
-    <div style="text-align:center;margin-top:35px;">
-        <a
-          href="https://wa.me/919561298384"
-          class="btn btn-whatsapp"
-          target="_blank">
-          Chat on WhatsApp
-        </a>
-    </div>
-
-</div>
-</section>
-
-<!-- DIGITAL PROFILES -->
-<section class="digital-profiles" style="display:block; padding:55px 20px; background:#f8fbff;">
-    <div class="container">
-
-        <div class="section-title">
-            <h2>आमचे डिजिटल प्रोफाइल</h2>
-            <p>डिजिटल माध्यमातून स्वराईशी जोडलेले राहा</p>
-        </div>
-
-       <div class="social-grid" style="max-width:850px; margin:30px auto 0; display:grid; grid-template-columns:repeat(2,1fr); gap:18px;">
-
-            <!-- Instagram -->
-            <a
-                href="https://www.instagram.com/swarayee_comps_and_infotech/"
-                target="_blank"
-                style="display:flex; align-items:center; gap:15px; padding:18px 20px; background:#fff; border:1px solid #e3ebf5; border-radius:15px; text-decoration:none; color:#222; box-shadow:0 5px 18px rgba(0,0,0,.07);"
-                onclick="gtag('event','instagram_1_click',{button_name:'Instagram 1'});"
-            >
-                <span class="social-icon">📸</span>
-                <span class="social-info">
-                    <strong>Instagram</strong>
-                    <small>@swarayee_comps_and_infotech</small>
-                </span>
+            <a href="https://instagram.com/swarayee_comps_and_infotech" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-saffron-400 transition">
+              <div class="p-3 rounded-xl bg-brand-50 text-brand-600">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 font-semibold">Instagram Digital Profile</div>
+                <div class="text-base font-bold text-slate-900">@swarayee_comps_and_infotech</div>
+              </div>
             </a>
-
-            <!-- WhatsApp -->
-            <a
-                href="https://wa.me/919561298384"
-                target="_blank"
-                style="display:flex; align-items:center; gap:15px; padding:18px 20px; background:#fff; border:1px solid #e3ebf5; border-radius:15px; text-decoration:none; color:#222; box-shadow:0 5px 18px rgba(0,0,0,.07);"
-                onclick="gtag('event','whatsapp_click',{button_name:'WhatsApp'});"
-            >
-                <span class="social-icon">💬</span>
-                <span class="social-info">
-                    <strong>WhatsApp</strong>
-                    <small>Chat with Swarayee</small>
-                </span>
-            </a>
-
-            <!-- Call -->
-            <a
-                href="tel:+919561298384"
-                style="display:flex; align-items:center; gap:15px; padding:18px 20px; background:#fff; border:1px solid #e3ebf5; border-radius:15px; text-decoration:none; color:#222; box-shadow:0 5px 18px rgba(0,0,0,.07);"
-                onclick="gtag('event','call_click',{button_name:'Call'});"
-            >
-                <span class="social-icon">📞</span>
-                <span class="social-info">
-                    <strong>Call Us</strong>
-                    <small>9561298384</small>
-                </span>
-            </a>
-
-            <!-- Google Maps -->
-            <a
-                href="https://www.google.com/maps/dir/?api=1&destination=16.9698358%2C73.633193&travelmode=driving"
-                target="_blank"
-style="display:flex; align-items:center; gap:15px; padding:18px 20px; background:#fff; border:1px solid #e3ebf5; border-radius:15px; text-decoration:none; color:#222; box-shadow:0 5px 18px rgba(0,0,0,.07);"                onclick="gtag('event','maps_click',{button_name:'Google Maps'});"
-            >
-                <span class="social-icon">📍</span>
-                <span class="social-info">
-                    <strong>Google Maps</strong>
-                    <small>Get Directions</small>
-                </span>
-            </a>
-
+          </div>
         </div>
 
+        <div class="lg:col-span-7">
+          <div class="bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-sm">
+            <h3 class="text-2xl font-bold text-slate-900 mb-2" data-i18n="form_title">Quick Enquiry Form</h3>
+            <p class="text-sm text-slate-500 mb-6" data-i18n="form_sub">Submit your details to connect instantly via WhatsApp.</p>
+
+            <form id="inquiryForm" onsubmit="sendToWhatsApp(event)" class="space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Full Name *</label>
+                  <input type="text" id="fname" required placeholder="e.g. Rahul Patil" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Mobile Number *</label>
+                  <input type="tel" id="fphone" required placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:border-brand-600 outline-none text-sm" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Preferred Location / Hub</label>
+                  <select id="fbranch" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 outline-none text-sm bg-white">
+                    <option value="Ghogaon (Karad, Satara)">Ghogaon (Karad, Satara)</option>
+                    <option value="Dabhole Bk. (Sangameshwar, Ratnagiri)">Dabhole Bk. (Sangameshwar, Ratnagiri)</option>
+                    <option value="Ond Head Office / B2B Pallets">Ond Head Office / B2B Pallets</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1.5">Interest Category</label>
+                  <select id="fservice" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 outline-none text-sm bg-white">
+                    <option value="MS-CIT / MKCL Courses">MS-CIT / MKCL Courses</option>
+                    <option value="Tally / Basic Computer">Tally / Basic Computer</option>
+                    <option value="Banking & Citizen E-Services">Banking & Citizen E-Services</option>
+                    <option value="Custom Rubber Stamp Making">Custom Rubber Stamp Making</option>
+                    <option value="Industrial Wooden Pallets / Box">Industrial Wooden Pallets / Box</option>
+                    <option value="Work-Based Learning Internship">Work-Based Learning Internship</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Message / Requirement</label>
+                <textarea id="fmsg" rows="3" placeholder="Write your query, stamp matter, or pallet quantity..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 outline-none text-sm"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-gradient-to-r from-brand-600 to-brand-700 hover:from-saffron-500 hover:to-saffron-600 text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span data-i18n="form_btn">Send Enquiry on WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
     </div>
-</section>
+  </section>
 
+  <!-- Footer with Circular Logo -->
+  <footer class="bg-slate-950 text-slate-400 py-12 border-t border-brand-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
+      <div class="flex items-center gap-4">
+        <img src="swarayee-logo.png"
+             onerror="if(this.dataset.step=='1'){this.dataset.step='2';this.src='swarayee_logo.jpeg';}else if(this.dataset.step=='2'){this.style.display='none';}else{this.dataset.step='1';this.src='swarayee-logo.jpg';}"
+             alt="Swarayee Logo"
+             class="h-12 w-12 rounded-full object-contain bg-white p-0.5 ring-2 ring-saffron-500/60" />
+        <div>
+          <div class="text-white font-bold text-base">Swarayee Comps & Infotech (OPC) Pvt. Ltd.</div>
+          <div class="text-xs text-saffron-400 font-semibold tracking-wider uppercase">Solutions • Support • Success</div>
+          <div class="text-[11px] mt-1 text-slate-500">CIN: U80900PN2023OPC217692 | GSTIN: 27ABKCS1334D1ZJ</div>
+        </div>
+      </div>
+      <div class="text-xs text-slate-500">
+        © <span id="year"></span> Swarayee Infotech. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
 
-<!-- FOOTER -->
-<footer>
-<div class="container">
+  <!-- Lightbox Modal for Gallery -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+    <div class="relative max-w-3xl w-full bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 shadow-2xl" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute top-3 right-3 z-10 bg-slate-800/80 hover:bg-slate-700 text-white p-2 rounded-full transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <img id="lightboxImg" src="" alt="" class="w-full max-h-[75vh] object-contain bg-black" />
+      <div class="p-4 text-center text-white text-sm font-semibold" id="lightboxCaption"></div>
+    </div>
+  </div>
 
-    <strong>Swarayee Comps &amp; Infotech</strong><br>
-    ज्ञानदीपः प्रगतये
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919561298384" target="_blank" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-40 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl transition hover:scale-105 flex items-center justify-center">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+  </a>
 
-    <p style="margin-top:10px;">
-        Education • Technology • Digital Services • Business Support
-    </p>
+  <!-- JavaScript -->
+  <script>
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-    <p>
-        <strong>CIN:</strong> U80900PN2023OPC217692
-        &nbsp; | &nbsp;
-        <strong>GSTIN:</strong> 27ABKCS1334D1ZJ
-    </p>
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
 
-    <p>
-        <strong>Registered Office:</strong><br>
-        Balsiddha Saw Mill, Birobanagar, Ond,<br>
-        Tal. Karad, Dist. Satara,<br>
-        Maharashtra – 415111
-    </p>
+    function filterCourses(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-brand-600', 'text-white');
+        b.classList.add('bg-white', 'text-slate-700');
+      });
+      btn.classList.remove('bg-white', 'text-slate-700');
+      btn.classList.add('bg-brand-600', 'text-white');
 
-    <p>
-        <strong>Landline:</strong>
-        <a href="tel:02164251127">02164-251127</a>
-    </p>
+      document.querySelectorAll('.course-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.category === category) ? 'block' : 'none';
+      });
+    }
 
-    <p style="margin-top:12px;">
-        © 2026 Swarayee Comps &amp; Infotech. All Rights Reserved.
-    </p>
+    function filterProducts(category, btn) {
+      document.querySelectorAll('.prod-filter-btn').forEach(b => {
+        b.classList.remove('bg-brand-600', 'text-white');
+        b.classList.add('bg-white', 'text-slate-700');
+      });
+      btn.classList.remove('bg-white', 'text-slate-700');
+      btn.classList.add('bg-brand-600', 'text-white');
 
-</div>
-</footer>
+      document.querySelectorAll('.product-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.pcat === category) ? 'flex' : 'none';
+      });
+    }
 
-<!-- FLOATING WHATSAPP -->
-<a
-    class="whatsapp"
-    href="https://wa.me/919561298384"
-    target="_blank"
-    aria-label="WhatsApp">
-    ☎
-</a>
+    function quoteProduct(productName) {
+      const text = `Hello Swarayee Comps & Infotech,%0AI am interested in purchasing: *${encodeURIComponent(productName)}*.%0APlease share bulk pricing, availability, and delivery details.`;
+      window.open(`https://wa.me/919561298384?text=${text}`, '_blank');
+    }
 
-<script>
-/* =====================================
-   SWARAYEE GA4 BUSINESS EVENT TRACKING
-===================================== */
+    function orderStamp(stampType) {
+      const text = `Hello Swarayee Comps & Infotech,%0AI want to order a *${encodeURIComponent(stampType)}*.%0APlease let me know the pricing and design process. I will share my stamp text/details here.`;
+      window.open(`https://wa.me/919561298384?text=${text}`, '_blank');
+    }
 
-document.addEventListener("DOMContentLoaded", function () {
+    function filterGallery(category, btn) {
+      document.querySelectorAll('.gal-filter-btn').forEach(b => {
+        b.classList.remove('bg-brand-600', 'text-white');
+        b.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      btn.classList.remove('bg-slate-100', 'text-slate-700');
+      btn.classList.add('bg-brand-600', 'text-white');
 
-    /* WhatsApp clicks */
-    document.querySelectorAll('a[href*="wa.me"]').forEach(function (link) {
-        link.addEventListener("click", function () {
-            gtag("event", "whatsapp_click", {
-                button_name: "WhatsApp"
-            });
-        });
-    });
+      document.querySelectorAll('.gal-item').forEach(item => {
+        item.style.display = (category === 'all' || item.dataset.gcat === category) ? 'block' : 'none';
+      });
+    }
 
-/* Instagram Account 1 */
-document.querySelectorAll('a[href*="instagram.com/swarayee_comps_and_infotech"]').forEach(function (link) {
-    link.addEventListener("click", function () {
-        gtag("event", "instagram_1_click", {
-            button_name: "Instagram 1"
-        });
-    });
-});
-  
-    /* Phone / Call clicks */
-    document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
-        link.addEventListener("click", function () {
-            gtag("event", "call_click", {
-                button_name: "Call"
-            });
-        });
-    });
+    function openLightbox(el) {
+      const img = el.querySelector('img');
+      const title = el.querySelector('h4').textContent;
+      document.getElementById('lightboxImg').src = img.src;
+      document.getElementById('lightboxCaption').textContent = title;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+    }
 
-    /* Google Maps clicks */
-    document.querySelectorAll('a[href*="google.com/maps"]').forEach(function (link) {
-        link.addEventListener("click", function () {
-            gtag("event", "maps_click", {
-                button_name: "Google Maps"
-            });
-        });
-    });
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('fname').value.trim();
+      const phone = document.getElementById('fphone').value.trim();
+      const branch = document.getElementById('fbranch').value;
+      const service = document.getElementById('fservice').value;
+      const msg = document.getElementById('fmsg').value.trim();
 
-});
-</script>
+      const text = `*New Website Enquiry - Swarayee Infotech*%0A%0A` +
+                   `*Name:* ${encodeURIComponent(name)}%0A` +
+                   `*Phone:* ${encodeURIComponent(phone)}%0A` +
+                   `*Location:* ${encodeURIComponent(branch)}%0A` +
+                   `*Interest:* ${encodeURIComponent(service)}%0A` +
+                   `*Message:* ${encodeURIComponent(msg || 'N/A')}`;
 
+      window.open(`https://wa.me/919561298384?text=${text}`, '_blank');
+    }
+
+    let currentLang = 'en';
+    const translations = {
+      en: {
+        nav_home: "Home", nav_about: "Legacy", nav_courses: "Courses", nav_banking: "Banking",
+        nav_stamps: "Rubber Stamps", nav_products: "Wooden Pallets", nav_gallery: "Gallery", nav_branches: "Branches", nav_contact: "Contact", nav_cta: "Enquire Now",
+        hero_badge: "Solutions • Support • Success",
+        hero_title: 'Empowering Skills. <br class="hidden sm:block" /><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-brand-500 to-saffron-500">Building Opportunities.</span>',
+        hero_desc: "Swarayee Comps & Infotech (OPC) Pvt. Ltd. bridges skill development, citizen banking & digital services, custom rubber stamp making, and industrial B2B wooden pallet supply — empowering students, businesses, and communities across Maharashtra.",
+        hero_btn1: 'Explore Courses <i data-lucide="graduation-cap" class="w-5 h-5"></i>',
+        hero_btn_stamp: '<i data-lucide="stamp" class="w-5 h-5"></i> Rubber Stamps',
+        hero_btn_pallet: '<i data-lucide="package" class="w-5 h-5 text-brand-600"></i> Wooden Pallets',
+        stat_1: "Legacy Since Nov 2010", stat_2: "Satara & Ratnagiri Branches", stat_3: "Edu, Bank, Stamps & B2B",
+        card_title: "Integrated Service Ecosystem", card_sub: "Trusted hub for learning, finance, stamps & B2B supply.",
+        pill_1_t: "Computer & Skill Training", pill_1_d: "MS-CIT, KLiC Courses, Tally & Practical Internships",
+        pill_2_t: "Banking & Citizen E-Services", pill_2_d: "AEPS Cash Services, Account Support & Online Applications",
+        pill_4_t: "Custom Rubber Stamp Making", pill_4_d: "Self-Inking, Pre-Inked, Round Seals, Date & Signature Stamps",
+        pill_3_t: "Industrial Wooden Pallets (IndiaMART)", pill_3_d: "2-Way, 4-Way, Fumigated Pallets & Wooden Pallet Boxes",
+        about_tag: "Our Journey & Vision", about_title: "Over a Decade of Empowering Youth, Communities & Industries",
+        about_p1: "Our journey began in <strong>November 2010</strong> through <em>Universal Computers</em>, delivering foundational computer courses and serving as an <strong>MKCL Authorized Learning Centre (ALC)</strong>.",
+        about_p2: "Building upon years of trust, <strong>Swarayee Comps And Infotech (OPC) Pvt. Ltd.</strong> was incorporated on <strong>06 January 2023</strong> to expand across computer education, banking & citizen digital services, custom rubber stamp manufacturing, and industrial wooden pallet supply.",
+        about_c1: "Practical-First Training", about_c2: "Rural Financial Inclusion", about_c3: "Fast Custom Rubber Stamps", about_c4: "Verified B2B Pallet Trader",
+        tl_1_t: "Foundation as Universal Computers", tl_1_d: "Started in November 2010 with Computer Basic Training and achieved MKCL Authorized Learning Centre (ALC) recognition.",
+        tl_2_t: "Incorporated as OPC Pvt. Ltd.", tl_2_d: "Officially registered as Swarayee Comps And Infotech (OPC) Pvt. Ltd. on 06 Jan 2023 (CIN: U80900PN2023OPC217692).",
+        tl_3_t: "Multi-Domain Regional Leader", tl_3_d: "Operating in Karad (Satara) & Sangameshwar (Ratnagiri) across IT Education, Banking & E-Services, Custom Rubber Stamps, and Industrial Wooden Pallets.",
+        crs_tag: "Training Programs", crs_title: "Popular Courses & Certifications",
+        bnk_tag: "Banking & Citizen Services", bnk_title: "Local Banking Support & Digital Citizen Point",
+        bnk_desc: "No need to wait in long bank queues or travel far for everyday banking and e-governance tasks. Our center provides fast, secure, and transparent financial and digital assistance for rural and semi-urban citizens.",
+        bnk_box_t: "Safe, Aadhaar-Verified Assistance", bnk_box_d: "Instant biometric verification, printed transaction receipts, and complete privacy for all banking and government portal applications.",
+        bnk_cta: 'Enquire About Banking Services <i data-lucide="arrow-right" class="w-4 h-4"></i>',
+        b1_t: "AEPS Cash Services", b1_d: "Aadhaar Enabled Payment System (AEPS) for instant Cash Withdrawal, Balance Enquiry, and Mini Statement using fingerprint authentication across major banks.",
+        b2_t: "Money Transfer & Deposits", b2_d: "Fast Domestic Money Transfer (DMT) to any bank account in India, cash deposit support, and UPI / digital payment guidance.",
+        b3_t: "Account & DBT Support", b3_d: "Guidance for Savings Account opening, Aadhaar-NPCI seeding check for Govt. DBT schemes (PM-KISAN, Ladki Bahin, Scholarships), and KYC updates.",
+        b4_t: "Utility Bills & Citizen E-Services", b4_d: "Electricity bill payments, FASTag recharge, PAN card applications, exam/scholarship form filling, and citizen document assistance.",
+        stm_tag: "Custom Office & Business Stationery", stm_title: "Fast & Precision Rubber Stamp Making Service",
+        stm_desc: "Get crisp, long-lasting custom rubber stamps designed and delivered quickly for Companies, Shops, Schools, Gram Panchayats, Hospitals, Doctors, Advocates, and Banks — in both English and Marathi fonts.",
+        st1_t: "Self-Inking Stamps", st1_d: "Built-in ink pad mechanism for clean, fast, one-hand stamping. Best for invoices, bank cheques, address blocks & office counters.",
+        st2_t: "Pre-Inked (Sun) Stamps", st2_d: "Laser-sharp HD impression quality with 5,000+ prints per refill. Ideal for company logos, doctor prescriptions & crisp signatures.",
+        st3_t: "Round & Official Seals", st3_d: "Standard circular seals for Pvt. Ltd. / OPC companies, Trusts, Schools, Gram Panchayats, Proprietary firms & Authorized Signatories.",
+        st4_t: "Polymer, Date & GST Stamps", st4_d: "Affordable traditional handle stamps, rotating Date / Received / Paid stamps, GST number blocks & custom pocket stamps.",
+        st_btn: "Order on WhatsApp",
+        ind_title: "Industrial Wooden Pallets & Packaging Catalog",
+        ind_sub: "High-strength industrial wooden pallets, fumigated export pallets, and wooden pallet boxes for manufacturing, logistics, warehousing, and retail supply across Maharashtra.",
+        bulk_t: "Custom Sizes & Bulk Orders", bulk_d: "Need custom pallet dimensions or wholesale truckload supply for MIDC factories, warehouses, or cold storages? Contact us for GST invoicing & fast dispatch.",
+        gal_tag: "Visual Showcase", gal_title: "Center, Training & Warehouse Gallery", gal_sub: "Click any photo to view full size.",
+        br_tag: "Our Presence", br_title: "Branches & Corporate Offices", br_sub: "Serving students, citizens, and businesses across Satara and Ratnagiri districts.",
+        cnt_tag: "Get In Touch", cnt_title: "Connect with Swarayee Infotech", cnt_sub: "Have questions about MKCL admissions, banking support, custom rubber stamps, or bulk wooden pallet orders? Reach out to our team directly.",
+        form_title: "Quick Enquiry Form", form_sub: "Submit your details to connect instantly via WhatsApp.", form_btn: "Send Enquiry on WhatsApp"
+      },
+      mr: {
+        nav_home: "मुख्यपृष्ठ", nav_about: "ओळख", nav_courses: "कोर्सेस", nav_banking: "बँकिंग सेवा",
+        nav_stamps: "रबर स्टॅम्प", nav_products: "वुडन पॅलेट्स", nav_gallery: "गॅलरी", nav_branches: "शाखा", nav_contact: "संपर्क", nav_cta: "चौकशी करा",
+        hero_badge: "सोल्यूशन्स • सपोर्ट • सक्सेस",
+        hero_title: 'कौशल्य विकास आणि <br class="hidden sm:block" /><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-brand-500 to-saffron-500">संधींची नवी भरारी.</span>',
+        hero_desc: "स्वराई कॉम्प्स अँड इन्फोटेक (OPC) प्रा. लि. मार्फत विद्यार्थी, ग्रामीण नागरिक व उद्योजकांसाठी संगणक शिक्षण, बँकिंग व डिजिटल सेवा, कस्टम रबर स्टॅम्प मेकिंग तसेच इंडस्ट्रियल वुडन पॅलेट्स पुरवले जातात.",
+        hero_btn1: 'कोर्सेस पहा <i data-lucide="graduation-cap" class="w-5 h-5"></i>',
+        hero_btn_stamp: '<i data-lucide="stamp" class="w-5 h-5"></i> रबर स्टॅम्प सेवा',
+        hero_btn_pallet: '<i data-lucide="package" class="w-5 h-5 text-brand-600"></i> वुडन पॅलेट्स',
+        stat_1: "नोव्हेंबर २०१० पासूनचा अनुभव", stat_2: "सातारा व रत्नागिरी शाखा", stat_3: "शिक्षण, बँकिंग, स्टॅम्प व B2B",
+        card_title: "एकात्मिक सेवा प्रणाली", card_sub: "शिक्षण, आर्थिक सुविधा, रबर स्टॅम्प व औद्योगिक पुरवठ्याचे विश्वासू केंद्र.",
+        pill_1_t: "संगणक व कौशल्य प्रशिक्षण", pill_1_d: "MS-CIT, KLiC कोर्सेस, टॅली व प्रॅक्टिकल इंटर्नशिप",
+        pill_2_t: "बँकिंग व डिजिटल नागरिक सेवा", pill_2_d: "AEPS कॅश सेवा, खाते सहाय्य आणि ऑनलाईन अर्ज",
+        pill_4_t: "कस्टम रबर स्टॅम्प मेकिंग", pill_4_d: "सेल्फ-इंकिंग, प्री-इंक्ड, गोल कंपनी सील व तारीख स्टॅम्प",
+        pill_3_t: "इंडस्ट्रियल वुडन पॅलेट्स (IndiaMART)", pill_3_d: "२-वे, ४-वे, फ्युमिगेटेड पॅलेट्स व वुडन पॅलेट बॉक्स",
+        about_tag: "आमचा प्रवास आणि ध्येय", about_title: "युवक, नागरिक आणि उद्योगांच्या सक्षमीकरणाचा एक दशकाहून अधिक प्रवास",
+        about_p1: "कंपनीच्या स्थापनेपूर्वी <strong>नोव्हेंबर २०१०</strong> मध्ये <em>Universal Computers</em> द्वारे संगणक शिक्षणास सुरुवात झाली आणि <strong>MKCL अधिकृत केंद्र (ALC)</strong> म्हणून मान्यता मिळाली.",
+        about_p2: "या दीर्घ अनुभवाच्या आधारे <strong>०६ जानेवारी २०२३</strong> रोजी <strong>Swarayee Comps And Infotech (OPC) Pvt. Ltd.</strong> ची स्थापना होऊन संगणक शिक्षण, बँकिंग व डिजिटल सेवा, कस्टम रबर स्टॅम्प आणि वुडन पॅलेट्स क्षेत्रात विस्तार केला गेला.",
+        about_c1: "१००% प्रॅक्टिकल प्रशिक्षण", about_c2: "ग्रामीण आर्थिक समावेशन", about_c3: "त्वरित कस्टम रबर स्टॅम्प", about_c4: "अधिकृत B2B पॅलेट सप्लायर",
+        tl_1_t: "Universal Computers ची सुरुवात", tl_1_d: "नोव्हेंबर २०१० मध्ये बेसिक संगणक प्रशिक्षणास सुरुवात आणि MKCL अधिकृत केंद्र (ALC) म्हणून मान्यता.",
+        tl_2_t: "OPC प्रा. लि. कंपनीची स्थापना", tl_2_d: "०६ जानेवारी २०२३ रोजी Swarayee Comps And Infotech (OPC) Pvt. Ltd. ची अधिकृत नोंदणी (CIN: U80900PN2023OPC217692).",
+        tl_3_t: "बहुआयामी प्रादेशिक नेतृत्व", tl_3_d: "कराड (सातारा) व संगमेश्वर (रत्नागिरी) येथे शाखांसह संगणक शिक्षण, बँकिंग सेवा, रबर स्टॅम्प आणि वुडन पॅलेट सप्लाय मध्ये कार्यरत.",
+        crs_tag: "प्रशिक्षण कार्यक्रम", crs_title: "लोकप्रिय कोर्सेस आणि प्रमाणपत्रे",
+        bnk_tag: "बँकिंग आणि नागरिक सेवा", bnk_title: "स्थानिक बँकिंग सहाय्य आणि डिजिटल सेवा केंद्र",
+        bnk_desc: "बँकेतील लांब रांगांमध्ये न थांबता दररोजच्या बँकिंग आणि शासकीय ई-सेवांसाठी आमच्या केंद्रावर जलद, सुरक्षित व पारदर्शक सुविधा मिळवा.",
+        bnk_box_t: "सुरक्षित, आधार-प्रमाणित सेवा", bnk_box_d: "तत्काळ बायोमेट्रिक पडताळणी, व्यवहाराची प्रिंटेड पावती आणि संपूर्ण गोपनीयतेची खात्री.",
+        bnk_cta: 'बँकिंग सेवांबाबत चौकशी करा <i data-lucide="arrow-right" class="w-4 h-4"></i>',
+        b1_t: "AEPS कॅश सेवा (आधार पेमेंट)", b1_d: "फक्त आधार कार्ड आणि अंगठ्याच्या ठशाद्वारे कोणत्याही बँक खात्यातून पैसे काढणे, शिल्लक तपासणे आणि मिनी स्टेटमेंट काढणे.",
+        b2_t: "मनी ट्रान्सफर व कॅश डिपॉझिट", b2_d: "भारतातील कोणत्याही बँक खात्यावर जलद डोमेस्टिक मनी ट्रान्सफर (DMT), पैसे जमा करणे आणि UPI/डिजिटल पेमेंट मार्गदर्शन.",
+        b3_t: "बँक खाते व शासकीय DBT सहाय्य", b3_d: "बचत खाते उघडण्यासाठी मदत, शासकीय योजनांसाठी (PM-KISAN, लाडकी बहीण, शिष्यवृत्ती) आधार-बँक लिंकिंग (NPCI) तपासणी व KYC सहाय्य.",
+        b4_t: "बिल पेमेंट आणि नागरिक ई-सेवा", b4_d: "वीज बिल भरणे, FASTag रिचार्ज, पॅन कार्ड अर्ज, परीक्षा/शिष्यवृत्ती फॉर्म आणि विविध दाखल्यांचे ऑनलाईन अर्ज.",
+        stm_tag: "कस्टम ऑफिस आणि बिझनेस स्टेशनरी", stm_title: "जलद आणि आकर्षक रबर स्टॅम्प मेकिंग सेवा",
+        stm_desc: "कंपन्या, दुकाने, शाळा, ग्रामपंचायत, हॉस्पिटल, डॉक्टर, वकील आणि बँकांच्या कामकाजासाठी इंग्रजी व मराठीमध्ये सुस्पष्ट आणि टिकाऊ रबर स्टॅम्प जलद तयार करून मिळतील.",
+        st1_t: "सेल्फ-इंकिंग स्टॅम्प (Self-Inking)", st1_d: "वेगळ्या इंक पॅडची गरज नाही — इन-बिल्ट इंक पॅडमुळे बिलिंग, चेक आणि ऑफिस कागदपत्रांवर जलद व स्वच्छ ठसा उमटतो.",
+        st2_t: "प्री-इंक्ड / सन स्टॅम्प (Pre-Inked)", st2_d: "लेझर-शार्प HD प्रिंट क्वालिटीसह एका रिफिलमध्ये ५,०००+ ठसे. कंपनी लोगो, डॉक्टरांचे प्रिस्क्रिप्शन आणि सही स्टॅम्पसाठी सर्वोत्तम.",
+        st3_t: "गोल व कार्यालयीन सील (Round Seal)", st3_d: "Pvt. Ltd. / OPC कंपन्या, संस्था, शाळा, ग्रामपंचायत, प्रोप्रायटर दुकाने आणि Authorized Signatory साठी गोल स्टॅम्प.",
+        st4_t: "पॉलिमर, तारीख व GST स्टॅम्प", st4_d: "किफायतशीर हँडल स्टॅम्प, फिरते तारीख (Date / Received / Paid) स्टॅम्प, GST नंबर आणि पॉकेट स्टॅम्प.",
+        st_btn: "WhatsApp वर ऑर्डर करा",
+        ind_title: "इंडस्ट्रियल वुडन पॅलेट्स आणि पॅकेजिंग कॅटलॉग",
+        ind_sub: "कारखाने, गोदामे (Warehousing), लॉजिस्टिक्स आणि निर्यातीसाठी मजबूत इंडस्ट्रियल वुडन पॅलेट्स, फ्युमिगेटेड पॅलेट्स व वुडन पॅलेट बॉक्स होलसेल दरात उपलब्ध.",
+        bulk_t: "कस्टम साईज आणि बल्क ऑर्डर्स", bulk_d: "MIDC कारखाने, कोल्ड स्टोरेज किंवा वेअरहाऊससाठी खास साईजचे पॅलेट्स किंवा ट्रकलोड ऑर्डर हवी असल्यास GST बिलासह जलद पुरवठ्यासाठी संपर्क साधा.",
+        gal_tag: "फोटो गॅलरी", gal_title: "प्रशिक्षण केंद्र, लॅब आणि वेअरहाऊस गॅलरी", gal_sub: "मोठ्या आकारात पाहण्यासाठी कोणत्याही फोटोवर क्लिक करा.",
+        br_tag: "आमच्या शाखा", br_title: "प्रशिक्षण केंद्रे आणि कॉर्पोरेट कार्यालये", br_sub: "सातारा आणि रत्नागिरी जिल्ह्यातील विद्यार्थी, नागरिक व उद्योगांच्या सेवेत.",
+        cnt_tag: "संपर्क साधा", cnt_title: "स्वराई इन्फोटेकशी जोडलेले राहा", cnt_sub: "MKCL प्रवेश, बँकिंग सेवा, रबर स्टॅम्प किंवा वुडन पॅलेट्सच्या ऑर्डरसाठी थेट संपर्क साधा.",
+        form_title: "त्वरित चौकशी फॉर्म", form_sub: "तुमची माहिती भरा आणि थेट WhatsApp द्वारे आमच्याशी संपर्क साधा.", form_btn: "WhatsApp वर चौकशी पाठवा"
+      }
+    };
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'mr' : 'en';
+      document.getElementById('langLabel').textContent = currentLang === 'en' ? 'मराठी' : 'English';
+      const dict = translations[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
+        }
+      });
+      lucide.createIcons();
+    }
+  </script>
 </body>
 </html>
