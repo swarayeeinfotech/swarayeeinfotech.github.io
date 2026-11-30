@@ -357,3 +357,28 @@ footer small{opacity:.7}
     #about .info-box {
         padding: 18px;
     }
+.sw-ad-container {
+  max-width: 1140px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.sw-ad-card {
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sw-ad-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+}
+
+.sw-ad-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
